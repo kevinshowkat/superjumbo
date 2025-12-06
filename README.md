@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/superjumbologo.png" alt="Superjumbo logo" width="200" />
+</p>
+
 # Jumbo (web + server)
 
 Unified repository containing the Jumbo React front end and Django REST API. Use this codebase to explore the project locally or as a starting point for your own deployment.
