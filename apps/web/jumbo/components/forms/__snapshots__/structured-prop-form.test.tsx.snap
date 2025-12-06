@@ -1,0 +1,216 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`StructuredPropForm full rendering matches snapshot 1`] = `
+<StructuredPropForm
+  onSubmit={[Function]}
+  options={
+    Object {
+      "expressions": Object {
+        "simple_expression": Object {
+          "display": "Simple Expression",
+          "id": "simple_expression",
+          "input": Array [
+            "simple_type",
+          ],
+          "output": "float",
+        },
+      },
+      "types": Object {
+        "simple_type": Object {
+          "display": "A simple type",
+          "options": Array [
+            Object {
+              "display": "Foo",
+              "id": "foo",
+            },
+          ],
+        },
+      },
+    }
+  }
+>
+  <ReactFinalForm
+    onSubmit={[Function]}
+    render={[Function]}
+  >
+    <Form
+      className="text-left"
+      id="structured-prop-form"
+      inline={false}
+      onSubmit={[Function]}
+    >
+      <form
+        className="text-left"
+        id="structured-prop-form"
+        onSubmit={[Function]}
+      >
+        <h5
+          className="binary text-left"
+        >
+          Will: 
+        </h5>
+        <h6
+          className="special-link small text-left"
+        >
+          Choose one below
+        </h6>
+        <StructuredExpression
+          possibleExpressions={
+            Array [
+              Object {
+                "display": "Simple Expression",
+                "id": "simple_expression",
+                "input": Array [
+                  "simple_type",
+                ],
+                "output": "float",
+              },
+            ]
+          }
+          possibleTypes={
+            Object {
+              "simple_type": Object {
+                "display": "A simple type",
+                "options": Array [
+                  Object {
+                    "display": "Foo",
+                    "id": "foo",
+                  },
+                ],
+              },
+            }
+          }
+          suffix="1"
+        >
+          <div>
+            <FormGroup
+              key="0"
+            >
+              <div
+                className="form-group"
+              >
+                <FormLabel
+                  column={false}
+                  srOnly={false}
+                >
+                  <label
+                    className="form-label"
+                  >
+                    Simple Expression
+                  </label>
+                </FormLabel>
+                <Field
+                  component="input"
+                  name="expression-1"
+                  type="radio"
+                  value="simple_expression"
+                >
+                  <input
+                    checked={false}
+                    name="expression-1"
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onFocus={[Function]}
+                    type="radio"
+                    value="simple_expression"
+                  />
+                </Field>
+              </div>
+            </FormGroup>
+          </div>
+        </StructuredExpression>
+        <h5
+          className="binary text-left"
+        >
+          be greater than: 
+        </h5>
+        <h6
+          className="special-link small text-left"
+        >
+          Choose one below
+        </h6>
+        <StructuredExpression
+          possibleExpressions={
+            Array [
+              Object {
+                "display": "Simple Expression",
+                "id": "simple_expression",
+                "input": Array [
+                  "simple_type",
+                ],
+                "output": "float",
+              },
+            ]
+          }
+          possibleTypes={
+            Object {
+              "simple_type": Object {
+                "display": "A simple type",
+                "options": Array [
+                  Object {
+                    "display": "Foo",
+                    "id": "foo",
+                  },
+                ],
+              },
+            }
+          }
+          suffix="2"
+        >
+          <div>
+            <FormGroup
+              key="0"
+            >
+              <div
+                className="form-group"
+              >
+                <FormLabel
+                  column={false}
+                  srOnly={false}
+                >
+                  <label
+                    className="form-label"
+                  >
+                    Simple Expression
+                  </label>
+                </FormLabel>
+                <Field
+                  component="input"
+                  name="expression-2"
+                  type="radio"
+                  value="simple_expression"
+                >
+                  <input
+                    checked={false}
+                    name="expression-2"
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onFocus={[Function]}
+                    type="radio"
+                    value="simple_expression"
+                  />
+                </Field>
+              </div>
+            </FormGroup>
+          </div>
+        </StructuredExpression>
+        <Button
+          active={false}
+          className="w-100 bet-button"
+          disabled={false}
+          type="submit"
+          variant="primary"
+        >
+          <button
+            className="w-100 bet-button btn btn-primary"
+            disabled={false}
+            type="submit"
+          >
+            Add Prop
+          </button>
+        </Button>
+      </form>
+    </Form>
+  </ReactFinalForm>
+</StructuredPropForm>
+`;

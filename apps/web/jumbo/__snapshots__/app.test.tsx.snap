@@ -1,0 +1,385 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`App AppComponent matches snapshot 1`] = `
+<div
+  className="jumbo-container"
+>
+  <BrowserRouter>
+    <div
+      className="pb-5"
+    >
+      <Route
+        render={[Function]}
+      />
+      <Switch>
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/throne-room"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/create-team"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/team/:id/edit"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/team/:id"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/teams"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/game/:id/details/:scoreId"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/game/:id/edit"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/game/:id/grade"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/game/:id/details"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/game/:id/play"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/game/:id/create-prop"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/game/:id"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/create-game"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/settings"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/logout"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/login"
+        />
+        <Route
+          component={[Function]}
+          path="/privacy"
+        />
+        <Route
+          component={[Function]}
+          path="/about"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/rules"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/leaderboard"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/leaderboard-all-time"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/leaderboard-last-week"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/thankyou"
+        />
+        <Route
+          component={[Function]}
+          path="/tos"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          exact={true}
+          path="/"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          exact={true}
+          path="/inbox"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          path="/how-to-install"
+        />
+        <Route
+          component={
+            Object {
+              "$$typeof": Symbol(react.memo),
+              "WrappedComponent": [Function],
+              "compare": null,
+              "displayName": "Connect(WrapperComponent)",
+              "type": [Function],
+            }
+          }
+          exact={true}
+          path="/wagers"
+        />
+        <Route
+          component={[Function]}
+          exact={true}
+          path="/writer-terms"
+        />
+        <Route
+          component={[Function]}
+        />
+      </Switch>
+    </div>
+  </BrowserRouter>
+  <ToastContainer
+    autoClose={5000}
+    bodyClassName={null}
+    className="jumbo-toast-container"
+    closeButton={
+      <CloseButton
+        ariaLabel="close"
+      />
+    }
+    closeOnClick={true}
+    draggable={true}
+    draggablePercent={80}
+    hideProgressBar={false}
+    newestOnTop={false}
+    pauseOnFocusLoss={true}
+    pauseOnHover={true}
+    position="bottom-right"
+    progressClassName={null}
+    progressStyle={null}
+    role="alert"
+    rtl={false}
+    style={null}
+    toastClassName="jumbo-toast"
+    transition={[Function]}
+  />
+</div>
+`;
+
+exports[`App simple snapshot after loading 1`] = `
+<Provider
+  store={
+    Object {
+      "dispatch": [Function],
+      "getState": [Function],
+      "replaceReducer": [Function],
+      "subscribe": [Function],
+      Symbol(observable): [Function],
+    }
+  }
+>
+  <Connect(Component) />
+</Provider>
+`;
+
+exports[`App simple snapshot while loading 1`] = `<LoadingIndicator />`;

@@ -1,0 +1,181 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LoginRegisterRoute matches snapshot 1`] = `
+<ForwardRef
+  noGutters={false}
+>
+  <Container
+    fluid={false}
+  >
+    <Container
+      fluid={false}
+    >
+      <Link
+        className="quiet-link"
+        to="/"
+      >
+        <h3
+          className="text-right special-link"
+        >
+          <FontAwesomeIcon
+            border={false}
+            className="even-duller"
+            fixedWidth={false}
+            flip={null}
+            icon={
+              Object {
+                "icon": Array [
+                  352,
+                  512,
+                  Array [],
+                  "f00d",
+                  "M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z",
+                ],
+                "iconName": "times",
+                "prefix": "fas",
+              }
+            }
+            inverse={false}
+            listItem={false}
+            mask={null}
+            pull={null}
+            pulse={false}
+            rotation={null}
+            size="lg"
+            spin={false}
+            swapOpacity={false}
+            symbol={false}
+            title=""
+            transform={null}
+          />
+        </h3>
+      </Link>
+      <Navbar
+        className="reg-logo"
+        collapseOnSelect={false}
+        expand="lg"
+        variant="light"
+      >
+        <withRouter(LinkContainer)
+          className="reg-logo text-center"
+          to="/"
+        >
+          <img
+            className="reg-logo text-center"
+            src="/static/images/wager-town-banner.png"
+          />
+        </withRouter(LinkContainer)>
+      </Navbar>
+      <Col>
+        <h5
+          className="text-center binary"
+          style={
+            Object {
+              "paddingBottom": 20,
+              "paddingTop": 20,
+            }
+          }
+        >
+          Create Your Free Account
+        </h5>
+        <div>
+          <RegisterForm
+            onRegistrationComplete={[Function]}
+          />
+          <div
+            className="text-center"
+          >
+            <span
+              className="even-duller text-center small-details-text"
+            >
+              <small>
+                By clicking the "Register" button, you agree to Wager Town's 
+                <Link
+                  className="even-duller"
+                  to="tos"
+                >
+                  Terms
+                </Link>
+                 
+                and 
+                <Link
+                  className="even-duller"
+                  to="privacy"
+                >
+                  Privacy Policy.
+                </Link>
+                <br />
+                <br />
+              </small>
+            </span>
+          </div>
+        </div>
+      </Col>
+      <Col>
+        <hr />
+        <br />
+        <h5
+          className="text-left binary"
+          style={
+            Object {
+              "paddingBottom": 20,
+            }
+          }
+        >
+          Log In
+        </h5>
+        <LoginForm />
+      </Col>
+    </Container>
+    <br />
+    <br />
+    <Container
+      className="text-center nav-color"
+      fluid={false}
+    >
+      <br />
+      <br />
+      <span
+        className="p-2 small special-link"
+      >
+        <Link
+          className="even-duller"
+          to="/rules"
+        >
+          Rules
+        </Link>
+      </span>
+      <span
+        className="p-2 small special-link"
+      >
+        <Link
+          className="even-duller"
+          to="/tos"
+        >
+          Terms
+        </Link>
+      </span>
+      <span
+        className="p-2 small special-link"
+      >
+        <Link
+          className="even-duller"
+          to="/privacy"
+        >
+          Privacy
+        </Link>
+      </span>
+      <span
+        className="p-2 small special-link"
+      >
+        <Link
+          className="even-duller"
+          to="/about"
+        >
+          About
+        </Link>
+      </span>
+    </Container>
+  </Container>
+</ForwardRef>
+`;

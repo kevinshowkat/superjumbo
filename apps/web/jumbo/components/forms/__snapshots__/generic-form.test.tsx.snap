@@ -1,0 +1,1507 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GenericForm handles different input types 1`] = `
+<GenericForm
+  fields={
+    Array [
+      Object {
+        "name": "simple-input",
+      },
+      Object {
+        "name": "datetime",
+        "type": "datetime",
+      },
+      Object {
+        "name": "image",
+        "type": "image",
+      },
+      Object {
+        "name": "check",
+        "type": "check",
+      },
+      Object {
+        "name": "select",
+        "options": Array [
+          Object {
+            "display": "Foo",
+            "value": "foo",
+          },
+        ],
+        "type": "select",
+      },
+    ]
+  }
+  onSubmit={[Function]}
+>
+  <ReactFinalForm
+    onSubmit={[Function]}
+    render={[Function]}
+  >
+    <Form
+      inline={false}
+      noValidate={true}
+      onSubmit={[Function]}
+    >
+      <form
+        className=""
+        noValidate={true}
+        onSubmit={[Function]}
+      >
+        <WrappedComponent
+          key="0"
+          name="simple-input"
+        >
+          <Field
+            name="simple-input"
+          >
+            <Component
+              input={
+                Object {
+                  "name": "simple-input",
+                  "onBlur": [Function],
+                  "onChange": [Function],
+                  "onFocus": [Function],
+                  "type": undefined,
+                  "value": "",
+                }
+              }
+              meta={
+                Object {
+                  "active": false,
+                  "data": Object {},
+                  "dirty": false,
+                  "dirtySinceLastSubmit": false,
+                  "error": undefined,
+                  "initial": undefined,
+                  "invalid": false,
+                  "length": undefined,
+                  "modified": false,
+                  "pristine": true,
+                  "submitError": undefined,
+                  "submitFailed": false,
+                  "submitSucceeded": false,
+                  "submitting": false,
+                  "touched": false,
+                  "valid": true,
+                  "validating": false,
+                  "visited": false,
+                }
+              }
+              name="simple-input"
+            >
+              <GenericFieldWithFeedback
+                input={
+                  Object {
+                    "name": "simple-input",
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "onFocus": [Function],
+                    "type": undefined,
+                    "value": "",
+                  }
+                }
+                meta={
+                  Object {
+                    "active": false,
+                    "data": Object {},
+                    "dirty": false,
+                    "dirtySinceLastSubmit": false,
+                    "error": undefined,
+                    "initial": undefined,
+                    "invalid": false,
+                    "length": undefined,
+                    "modified": false,
+                    "pristine": true,
+                    "submitError": undefined,
+                    "submitFailed": false,
+                    "submitSucceeded": false,
+                    "submitting": false,
+                    "touched": false,
+                    "valid": true,
+                    "validating": false,
+                    "visited": false,
+                  }
+                }
+                name="simple-input"
+                renderInput={[Function]}
+              >
+                <FormGroup>
+                  <div
+                    className="form-group"
+                  >
+                    <FormLabel
+                      column={false}
+                      srOnly={false}
+                    >
+                      <label
+                        className="form-label"
+                      >
+                        Simple input
+                      </label>
+                    </FormLabel>
+                    <FormControl
+                      name="simple-input"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onFocus={[Function]}
+                      placeholder="Simple input"
+                      value=""
+                    >
+                      <input
+                        className="form-control"
+                        name="simple-input"
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onFocus={[Function]}
+                        placeholder="Simple input"
+                        value=""
+                      />
+                    </FormControl>
+                    <FormText
+                      className="text-danger"
+                    >
+                      <small
+                        className="text-danger form-text"
+                      />
+                    </FormText>
+                  </div>
+                </FormGroup>
+              </GenericFieldWithFeedback>
+            </Component>
+          </Field>
+        </WrappedComponent>
+        <WrappedComponent
+          key="1"
+          name="datetime"
+        >
+          <Field
+            name="datetime"
+          >
+            <Component
+              input={
+                Object {
+                  "name": "datetime",
+                  "onBlur": [Function],
+                  "onChange": [Function],
+                  "onFocus": [Function],
+                  "type": undefined,
+                  "value": "",
+                }
+              }
+              meta={
+                Object {
+                  "active": false,
+                  "data": Object {},
+                  "dirty": false,
+                  "dirtySinceLastSubmit": false,
+                  "error": undefined,
+                  "initial": undefined,
+                  "invalid": false,
+                  "length": undefined,
+                  "modified": false,
+                  "pristine": true,
+                  "submitError": undefined,
+                  "submitFailed": false,
+                  "submitSucceeded": false,
+                  "submitting": false,
+                  "touched": false,
+                  "valid": true,
+                  "validating": false,
+                  "visited": false,
+                }
+              }
+              name="datetime"
+            >
+              <GenericFieldWithFeedback
+                input={
+                  Object {
+                    "name": "datetime",
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "onFocus": [Function],
+                    "type": undefined,
+                    "value": "",
+                  }
+                }
+                meta={
+                  Object {
+                    "active": false,
+                    "data": Object {},
+                    "dirty": false,
+                    "dirtySinceLastSubmit": false,
+                    "error": undefined,
+                    "initial": undefined,
+                    "invalid": false,
+                    "length": undefined,
+                    "modified": false,
+                    "pristine": true,
+                    "submitError": undefined,
+                    "submitFailed": false,
+                    "submitSucceeded": false,
+                    "submitting": false,
+                    "touched": false,
+                    "valid": true,
+                    "validating": false,
+                    "visited": false,
+                  }
+                }
+                name="datetime"
+                renderInput={[Function]}
+              >
+                <FormGroup>
+                  <div
+                    className="form-group"
+                  >
+                    <FormLabel
+                      column={false}
+                      srOnly={false}
+                    >
+                      <label
+                        className="form-label"
+                      >
+                        Datetime
+                      </label>
+                    </FormLabel>
+                    <FormControl
+                      name="datetime"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onFocus={[Function]}
+                      type="datetime-local"
+                      value=""
+                    >
+                      <input
+                        className="form-control"
+                        name="datetime"
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onFocus={[Function]}
+                        type="datetime-local"
+                        value=""
+                      />
+                    </FormControl>
+                    <FormText
+                      className="text-danger"
+                    >
+                      <small
+                        className="text-danger form-text"
+                      />
+                    </FormText>
+                  </div>
+                </FormGroup>
+              </GenericFieldWithFeedback>
+            </Component>
+          </Field>
+        </WrappedComponent>
+        <WrappedComponent
+          key="2"
+          name="image"
+        >
+          <Field
+            name="image"
+          >
+            <Component
+              input={
+                Object {
+                  "name": "image",
+                  "onBlur": [Function],
+                  "onChange": [Function],
+                  "onFocus": [Function],
+                  "type": undefined,
+                  "value": "",
+                }
+              }
+              meta={
+                Object {
+                  "active": false,
+                  "data": Object {},
+                  "dirty": false,
+                  "dirtySinceLastSubmit": false,
+                  "error": undefined,
+                  "initial": undefined,
+                  "invalid": false,
+                  "length": undefined,
+                  "modified": false,
+                  "pristine": true,
+                  "submitError": undefined,
+                  "submitFailed": false,
+                  "submitSucceeded": false,
+                  "submitting": false,
+                  "touched": false,
+                  "valid": true,
+                  "validating": false,
+                  "visited": false,
+                }
+              }
+              name="image"
+            >
+              <GenericFieldWithFeedback
+                input={
+                  Object {
+                    "name": "image",
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "onFocus": [Function],
+                    "type": undefined,
+                    "value": "",
+                  }
+                }
+                meta={
+                  Object {
+                    "active": false,
+                    "data": Object {},
+                    "dirty": false,
+                    "dirtySinceLastSubmit": false,
+                    "error": undefined,
+                    "initial": undefined,
+                    "invalid": false,
+                    "length": undefined,
+                    "modified": false,
+                    "pristine": true,
+                    "submitError": undefined,
+                    "submitFailed": false,
+                    "submitSucceeded": false,
+                    "submitting": false,
+                    "touched": false,
+                    "valid": true,
+                    "validating": false,
+                    "visited": false,
+                  }
+                }
+                name="image"
+                renderInput={[Function]}
+              >
+                <FormGroup>
+                  <div
+                    className="form-group"
+                  >
+                    <FormLabel
+                      column={false}
+                      srOnly={false}
+                    >
+                      <label
+                        className="form-label"
+                      >
+                        Image
+                      </label>
+                    </FormLabel>
+                    <FormRow>
+                      <div
+                        className="form-row"
+                      >
+                        <Col
+                          className="custom-file"
+                        >
+                          <div
+                            className="custom-file col"
+                          >
+                            <FormControl
+                              className="custom-file-input"
+                              onChange={[Function]}
+                              type="file"
+                            >
+                              <input
+                                className="custom-file-input form-control-file"
+                                onChange={[Function]}
+                                type="file"
+                              />
+                            </FormControl>
+                            <FormLabel
+                              className="custom-file-label text-left"
+                              column={false}
+                              srOnly={false}
+                            >
+                              <label
+                                className="custom-file-label text-left form-label"
+                              >
+                                Choose file
+                              </label>
+                            </FormLabel>
+                          </div>
+                        </Col>
+                      </div>
+                    </FormRow>
+                    <FormText
+                      className="text-danger"
+                    >
+                      <small
+                        className="text-danger form-text"
+                      />
+                    </FormText>
+                  </div>
+                </FormGroup>
+              </GenericFieldWithFeedback>
+            </Component>
+          </Field>
+        </WrappedComponent>
+        <WrappedComponent
+          key="3"
+          name="check"
+        >
+          <Field
+            name="check"
+            type="checkbox"
+          >
+            <Component
+              input={
+                Object {
+                  "checked": false,
+                  "name": "check",
+                  "onBlur": [Function],
+                  "onChange": [Function],
+                  "onFocus": [Function],
+                  "type": "checkbox",
+                  "value": "",
+                }
+              }
+              meta={
+                Object {
+                  "active": false,
+                  "data": Object {},
+                  "dirty": false,
+                  "dirtySinceLastSubmit": false,
+                  "error": undefined,
+                  "initial": undefined,
+                  "invalid": false,
+                  "length": undefined,
+                  "modified": false,
+                  "pristine": true,
+                  "submitError": undefined,
+                  "submitFailed": false,
+                  "submitSucceeded": false,
+                  "submitting": false,
+                  "touched": false,
+                  "valid": true,
+                  "validating": false,
+                  "visited": false,
+                }
+              }
+              name="check"
+            >
+              <GenericFieldWithFeedback
+                hideLabel={true}
+                input={
+                  Object {
+                    "checked": false,
+                    "name": "check",
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "onFocus": [Function],
+                    "type": "checkbox",
+                    "value": "",
+                  }
+                }
+                meta={
+                  Object {
+                    "active": false,
+                    "data": Object {},
+                    "dirty": false,
+                    "dirtySinceLastSubmit": false,
+                    "error": undefined,
+                    "initial": undefined,
+                    "invalid": false,
+                    "length": undefined,
+                    "modified": false,
+                    "pristine": true,
+                    "submitError": undefined,
+                    "submitFailed": false,
+                    "submitSucceeded": false,
+                    "submitting": false,
+                    "touched": false,
+                    "valid": true,
+                    "validating": false,
+                    "visited": false,
+                  }
+                }
+                name="check"
+                renderInput={[Function]}
+              >
+                <FormGroup>
+                  <div
+                    className="form-group"
+                  >
+                    <FormCheck
+                      checked={false}
+                      disabled={false}
+                      inline={true}
+                      isInvalid={false}
+                      isValid={false}
+                      label="Check"
+                      name="check"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onFocus={[Function]}
+                      title=""
+                      type="checkbox"
+                      value=""
+                    >
+                      <div
+                        className="form-check form-check-inline"
+                      >
+                        <FormCheckInput
+                          as="input"
+                          checked={false}
+                          disabled={false}
+                          isInvalid={false}
+                          isStatic={false}
+                          isValid={false}
+                          name="check"
+                          onBlur={[Function]}
+                          onChange={[Function]}
+                          onFocus={[Function]}
+                          type="checkbox"
+                          value=""
+                        >
+                          <input
+                            checked={false}
+                            className="form-check-input"
+                            disabled={false}
+                            name="check"
+                            onBlur={[Function]}
+                            onChange={[Function]}
+                            onFocus={[Function]}
+                            type="checkbox"
+                            value=""
+                          />
+                        </FormCheckInput>
+                        <FormCheckLabel
+                          title=""
+                        >
+                          <label
+                            className="form-check-label"
+                            title=""
+                          >
+                            Check
+                          </label>
+                        </FormCheckLabel>
+                      </div>
+                    </FormCheck>
+                    <FormText
+                      className="text-danger"
+                    >
+                      <small
+                        className="text-danger form-text"
+                      />
+                    </FormText>
+                  </div>
+                </FormGroup>
+              </GenericFieldWithFeedback>
+            </Component>
+          </Field>
+        </WrappedComponent>
+        <WrappedComponent
+          key="4"
+          multiple={false}
+          name="select"
+          options={
+            Array [
+              Object {
+                "display": "Foo",
+                "value": "foo",
+              },
+            ]
+          }
+        >
+          <Field
+            name="select"
+            type="select"
+          >
+            <Component
+              input={
+                Object {
+                  "name": "select",
+                  "onBlur": [Function],
+                  "onChange": [Function],
+                  "onFocus": [Function],
+                  "type": "select",
+                  "value": "",
+                }
+              }
+              meta={
+                Object {
+                  "active": false,
+                  "data": Object {},
+                  "dirty": false,
+                  "dirtySinceLastSubmit": false,
+                  "error": undefined,
+                  "initial": undefined,
+                  "invalid": false,
+                  "length": undefined,
+                  "modified": false,
+                  "pristine": true,
+                  "submitError": undefined,
+                  "submitFailed": false,
+                  "submitSucceeded": false,
+                  "submitting": false,
+                  "touched": false,
+                  "valid": true,
+                  "validating": false,
+                  "visited": false,
+                }
+              }
+              multiple={false}
+              name="select"
+              options={
+                Array [
+                  Object {
+                    "display": "Foo",
+                    "value": "foo",
+                  },
+                ]
+              }
+            >
+              <GenericFieldWithFeedback
+                input={
+                  Object {
+                    "name": "select",
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "onFocus": [Function],
+                    "type": "select",
+                    "value": "",
+                  }
+                }
+                meta={
+                  Object {
+                    "active": false,
+                    "data": Object {},
+                    "dirty": false,
+                    "dirtySinceLastSubmit": false,
+                    "error": undefined,
+                    "initial": undefined,
+                    "invalid": false,
+                    "length": undefined,
+                    "modified": false,
+                    "pristine": true,
+                    "submitError": undefined,
+                    "submitFailed": false,
+                    "submitSucceeded": false,
+                    "submitting": false,
+                    "touched": false,
+                    "valid": true,
+                    "validating": false,
+                    "visited": false,
+                  }
+                }
+                multiple={false}
+                name="select"
+                options={
+                  Array [
+                    Object {
+                      "display": "Foo",
+                      "value": "foo",
+                    },
+                  ]
+                }
+                renderInput={[Function]}
+              >
+                <FormGroup>
+                  <div
+                    className="form-group"
+                  >
+                    <FormLabel
+                      column={false}
+                      srOnly={false}
+                    >
+                      <label
+                        className="form-label"
+                      >
+                        Select
+                      </label>
+                    </FormLabel>
+                    <FormControl
+                      as="select"
+                      multiple={false}
+                      name="select"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onFocus={[Function]}
+                      type="select"
+                      value=""
+                    >
+                      <select
+                        className="form-control"
+                        multiple={false}
+                        name="select"
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onFocus={[Function]}
+                        type="select"
+                        value=""
+                      >
+                        <option
+                          key="0"
+                          value="foo"
+                        >
+                          Foo
+                        </option>
+                      </select>
+                    </FormControl>
+                    <FormText
+                      className="text-danger"
+                    >
+                      <small
+                        className="text-danger form-text"
+                      />
+                    </FormText>
+                  </div>
+                </FormGroup>
+              </GenericFieldWithFeedback>
+            </Component>
+          </Field>
+        </WrappedComponent>
+        <FormText
+          className="text-danger"
+        >
+          <small
+            className="text-danger form-text"
+          />
+        </FormText>
+        <div
+          className="text-center"
+        >
+          <Button
+            active={false}
+            className="w-100 pink-bet-button fixed-bottom jeopardy"
+            disabled={false}
+            style={
+              Object {
+                "marginTop": 20,
+              }
+            }
+            type="submit"
+            variant="primary"
+          >
+            <button
+              className="w-100 pink-bet-button fixed-bottom jeopardy btn btn-primary"
+              disabled={false}
+              style={
+                Object {
+                  "marginTop": 20,
+                }
+              }
+              type="submit"
+            >
+              Submit
+            </button>
+          </Button>
+        </div>
+      </form>
+    </Form>
+  </ReactFinalForm>
+</GenericForm>
+`;
+
+exports[`GenericForm renders with a custom submit button 1`] = `
+<GenericForm
+  fields={
+    Array [
+      Object {
+        "name": "foobar",
+      },
+    ]
+  }
+  onSubmit={[Function]}
+  submitLabel="Do the thing!"
+>
+  <ReactFinalForm
+    onSubmit={[Function]}
+    render={[Function]}
+  >
+    <Form
+      inline={false}
+      noValidate={true}
+      onSubmit={[Function]}
+    >
+      <form
+        className=""
+        noValidate={true}
+        onSubmit={[Function]}
+      >
+        <WrappedComponent
+          key="0"
+          name="foobar"
+        >
+          <Field
+            name="foobar"
+          >
+            <Component
+              input={
+                Object {
+                  "name": "foobar",
+                  "onBlur": [Function],
+                  "onChange": [Function],
+                  "onFocus": [Function],
+                  "type": undefined,
+                  "value": "",
+                }
+              }
+              meta={
+                Object {
+                  "active": false,
+                  "data": Object {},
+                  "dirty": false,
+                  "dirtySinceLastSubmit": false,
+                  "error": undefined,
+                  "initial": undefined,
+                  "invalid": false,
+                  "length": undefined,
+                  "modified": false,
+                  "pristine": true,
+                  "submitError": undefined,
+                  "submitFailed": false,
+                  "submitSucceeded": false,
+                  "submitting": false,
+                  "touched": false,
+                  "valid": true,
+                  "validating": false,
+                  "visited": false,
+                }
+              }
+              name="foobar"
+            >
+              <GenericFieldWithFeedback
+                input={
+                  Object {
+                    "name": "foobar",
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "onFocus": [Function],
+                    "type": undefined,
+                    "value": "",
+                  }
+                }
+                meta={
+                  Object {
+                    "active": false,
+                    "data": Object {},
+                    "dirty": false,
+                    "dirtySinceLastSubmit": false,
+                    "error": undefined,
+                    "initial": undefined,
+                    "invalid": false,
+                    "length": undefined,
+                    "modified": false,
+                    "pristine": true,
+                    "submitError": undefined,
+                    "submitFailed": false,
+                    "submitSucceeded": false,
+                    "submitting": false,
+                    "touched": false,
+                    "valid": true,
+                    "validating": false,
+                    "visited": false,
+                  }
+                }
+                name="foobar"
+                renderInput={[Function]}
+              >
+                <FormGroup>
+                  <div
+                    className="form-group"
+                  >
+                    <FormLabel
+                      column={false}
+                      srOnly={false}
+                    >
+                      <label
+                        className="form-label"
+                      >
+                        Foobar
+                      </label>
+                    </FormLabel>
+                    <FormControl
+                      name="foobar"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onFocus={[Function]}
+                      placeholder="Foobar"
+                      value=""
+                    >
+                      <input
+                        className="form-control"
+                        name="foobar"
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onFocus={[Function]}
+                        placeholder="Foobar"
+                        value=""
+                      />
+                    </FormControl>
+                    <FormText
+                      className="text-danger"
+                    >
+                      <small
+                        className="text-danger form-text"
+                      />
+                    </FormText>
+                  </div>
+                </FormGroup>
+              </GenericFieldWithFeedback>
+            </Component>
+          </Field>
+        </WrappedComponent>
+        <FormText
+          className="text-danger"
+        >
+          <small
+            className="text-danger form-text"
+          />
+        </FormText>
+        <div
+          className="text-center"
+        >
+          <Button
+            active={false}
+            className="w-100 pink-bet-button fixed-bottom jeopardy"
+            disabled={false}
+            style={
+              Object {
+                "marginTop": 20,
+              }
+            }
+            type="submit"
+            variant="primary"
+          >
+            <button
+              className="w-100 pink-bet-button fixed-bottom jeopardy btn btn-primary"
+              disabled={false}
+              style={
+                Object {
+                  "marginTop": 20,
+                }
+              }
+              type="submit"
+            >
+              Do the thing!
+            </button>
+          </Button>
+        </div>
+      </form>
+    </Form>
+  </ReactFinalForm>
+</GenericForm>
+`;
+
+exports[`GenericForm renders with a single field 1`] = `
+<GenericForm
+  fields={
+    Array [
+      Object {
+        "name": "foobar",
+      },
+    ]
+  }
+  onSubmit={[Function]}
+>
+  <ReactFinalForm
+    onSubmit={[Function]}
+    render={[Function]}
+  >
+    <Form
+      inline={false}
+      noValidate={true}
+      onSubmit={[Function]}
+    >
+      <form
+        className=""
+        noValidate={true}
+        onSubmit={[Function]}
+      >
+        <WrappedComponent
+          key="0"
+          name="foobar"
+        >
+          <Field
+            name="foobar"
+          >
+            <Component
+              input={
+                Object {
+                  "name": "foobar",
+                  "onBlur": [Function],
+                  "onChange": [Function],
+                  "onFocus": [Function],
+                  "type": undefined,
+                  "value": "",
+                }
+              }
+              meta={
+                Object {
+                  "active": false,
+                  "data": Object {},
+                  "dirty": false,
+                  "dirtySinceLastSubmit": false,
+                  "error": undefined,
+                  "initial": undefined,
+                  "invalid": false,
+                  "length": undefined,
+                  "modified": false,
+                  "pristine": true,
+                  "submitError": undefined,
+                  "submitFailed": false,
+                  "submitSucceeded": false,
+                  "submitting": false,
+                  "touched": false,
+                  "valid": true,
+                  "validating": false,
+                  "visited": false,
+                }
+              }
+              name="foobar"
+            >
+              <GenericFieldWithFeedback
+                input={
+                  Object {
+                    "name": "foobar",
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "onFocus": [Function],
+                    "type": undefined,
+                    "value": "",
+                  }
+                }
+                meta={
+                  Object {
+                    "active": false,
+                    "data": Object {},
+                    "dirty": false,
+                    "dirtySinceLastSubmit": false,
+                    "error": undefined,
+                    "initial": undefined,
+                    "invalid": false,
+                    "length": undefined,
+                    "modified": false,
+                    "pristine": true,
+                    "submitError": undefined,
+                    "submitFailed": false,
+                    "submitSucceeded": false,
+                    "submitting": false,
+                    "touched": false,
+                    "valid": true,
+                    "validating": false,
+                    "visited": false,
+                  }
+                }
+                name="foobar"
+                renderInput={[Function]}
+              >
+                <FormGroup>
+                  <div
+                    className="form-group"
+                  >
+                    <FormLabel
+                      column={false}
+                      srOnly={false}
+                    >
+                      <label
+                        className="form-label"
+                      >
+                        Foobar
+                      </label>
+                    </FormLabel>
+                    <FormControl
+                      name="foobar"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onFocus={[Function]}
+                      placeholder="Foobar"
+                      value=""
+                    >
+                      <input
+                        className="form-control"
+                        name="foobar"
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onFocus={[Function]}
+                        placeholder="Foobar"
+                        value=""
+                      />
+                    </FormControl>
+                    <FormText
+                      className="text-danger"
+                    >
+                      <small
+                        className="text-danger form-text"
+                      />
+                    </FormText>
+                  </div>
+                </FormGroup>
+              </GenericFieldWithFeedback>
+            </Component>
+          </Field>
+        </WrappedComponent>
+        <FormText
+          className="text-danger"
+        >
+          <small
+            className="text-danger form-text"
+          />
+        </FormText>
+        <div
+          className="text-center"
+        >
+          <Button
+            active={false}
+            className="w-100 pink-bet-button fixed-bottom jeopardy"
+            disabled={false}
+            style={
+              Object {
+                "marginTop": 20,
+              }
+            }
+            type="submit"
+            variant="primary"
+          >
+            <button
+              className="w-100 pink-bet-button fixed-bottom jeopardy btn btn-primary"
+              disabled={false}
+              style={
+                Object {
+                  "marginTop": 20,
+                }
+              }
+              type="submit"
+            >
+              Submit
+            </button>
+          </Button>
+        </div>
+      </form>
+    </Form>
+  </ReactFinalForm>
+</GenericForm>
+`;
+
+exports[`GenericForm renders with multiple fields 1`] = `
+<GenericForm
+  fields={
+    Array [
+      Object {
+        "name": "foobar",
+      },
+      Object {
+        "name": "foobaz",
+      },
+    ]
+  }
+  onSubmit={[Function]}
+>
+  <ReactFinalForm
+    onSubmit={[Function]}
+    render={[Function]}
+  >
+    <Form
+      inline={false}
+      noValidate={true}
+      onSubmit={[Function]}
+    >
+      <form
+        className=""
+        noValidate={true}
+        onSubmit={[Function]}
+      >
+        <WrappedComponent
+          key="0"
+          name="foobar"
+        >
+          <Field
+            name="foobar"
+          >
+            <Component
+              input={
+                Object {
+                  "name": "foobar",
+                  "onBlur": [Function],
+                  "onChange": [Function],
+                  "onFocus": [Function],
+                  "type": undefined,
+                  "value": "",
+                }
+              }
+              meta={
+                Object {
+                  "active": false,
+                  "data": Object {},
+                  "dirty": false,
+                  "dirtySinceLastSubmit": false,
+                  "error": undefined,
+                  "initial": undefined,
+                  "invalid": false,
+                  "length": undefined,
+                  "modified": false,
+                  "pristine": true,
+                  "submitError": undefined,
+                  "submitFailed": false,
+                  "submitSucceeded": false,
+                  "submitting": false,
+                  "touched": false,
+                  "valid": true,
+                  "validating": false,
+                  "visited": false,
+                }
+              }
+              name="foobar"
+            >
+              <GenericFieldWithFeedback
+                input={
+                  Object {
+                    "name": "foobar",
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "onFocus": [Function],
+                    "type": undefined,
+                    "value": "",
+                  }
+                }
+                meta={
+                  Object {
+                    "active": false,
+                    "data": Object {},
+                    "dirty": false,
+                    "dirtySinceLastSubmit": false,
+                    "error": undefined,
+                    "initial": undefined,
+                    "invalid": false,
+                    "length": undefined,
+                    "modified": false,
+                    "pristine": true,
+                    "submitError": undefined,
+                    "submitFailed": false,
+                    "submitSucceeded": false,
+                    "submitting": false,
+                    "touched": false,
+                    "valid": true,
+                    "validating": false,
+                    "visited": false,
+                  }
+                }
+                name="foobar"
+                renderInput={[Function]}
+              >
+                <FormGroup>
+                  <div
+                    className="form-group"
+                  >
+                    <FormLabel
+                      column={false}
+                      srOnly={false}
+                    >
+                      <label
+                        className="form-label"
+                      >
+                        Foobar
+                      </label>
+                    </FormLabel>
+                    <FormControl
+                      name="foobar"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onFocus={[Function]}
+                      placeholder="Foobar"
+                      value=""
+                    >
+                      <input
+                        className="form-control"
+                        name="foobar"
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onFocus={[Function]}
+                        placeholder="Foobar"
+                        value=""
+                      />
+                    </FormControl>
+                    <FormText
+                      className="text-danger"
+                    >
+                      <small
+                        className="text-danger form-text"
+                      />
+                    </FormText>
+                  </div>
+                </FormGroup>
+              </GenericFieldWithFeedback>
+            </Component>
+          </Field>
+        </WrappedComponent>
+        <WrappedComponent
+          key="1"
+          name="foobaz"
+        >
+          <Field
+            name="foobaz"
+          >
+            <Component
+              input={
+                Object {
+                  "name": "foobaz",
+                  "onBlur": [Function],
+                  "onChange": [Function],
+                  "onFocus": [Function],
+                  "type": undefined,
+                  "value": "",
+                }
+              }
+              meta={
+                Object {
+                  "active": false,
+                  "data": Object {},
+                  "dirty": false,
+                  "dirtySinceLastSubmit": false,
+                  "error": undefined,
+                  "initial": undefined,
+                  "invalid": false,
+                  "length": undefined,
+                  "modified": false,
+                  "pristine": true,
+                  "submitError": undefined,
+                  "submitFailed": false,
+                  "submitSucceeded": false,
+                  "submitting": false,
+                  "touched": false,
+                  "valid": true,
+                  "validating": false,
+                  "visited": false,
+                }
+              }
+              name="foobaz"
+            >
+              <GenericFieldWithFeedback
+                input={
+                  Object {
+                    "name": "foobaz",
+                    "onBlur": [Function],
+                    "onChange": [Function],
+                    "onFocus": [Function],
+                    "type": undefined,
+                    "value": "",
+                  }
+                }
+                meta={
+                  Object {
+                    "active": false,
+                    "data": Object {},
+                    "dirty": false,
+                    "dirtySinceLastSubmit": false,
+                    "error": undefined,
+                    "initial": undefined,
+                    "invalid": false,
+                    "length": undefined,
+                    "modified": false,
+                    "pristine": true,
+                    "submitError": undefined,
+                    "submitFailed": false,
+                    "submitSucceeded": false,
+                    "submitting": false,
+                    "touched": false,
+                    "valid": true,
+                    "validating": false,
+                    "visited": false,
+                  }
+                }
+                name="foobaz"
+                renderInput={[Function]}
+              >
+                <FormGroup>
+                  <div
+                    className="form-group"
+                  >
+                    <FormLabel
+                      column={false}
+                      srOnly={false}
+                    >
+                      <label
+                        className="form-label"
+                      >
+                        Foobaz
+                      </label>
+                    </FormLabel>
+                    <FormControl
+                      name="foobaz"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onFocus={[Function]}
+                      placeholder="Foobaz"
+                      value=""
+                    >
+                      <input
+                        className="form-control"
+                        name="foobaz"
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onFocus={[Function]}
+                        placeholder="Foobaz"
+                        value=""
+                      />
+                    </FormControl>
+                    <FormText
+                      className="text-danger"
+                    >
+                      <small
+                        className="text-danger form-text"
+                      />
+                    </FormText>
+                  </div>
+                </FormGroup>
+              </GenericFieldWithFeedback>
+            </Component>
+          </Field>
+        </WrappedComponent>
+        <FormText
+          className="text-danger"
+        >
+          <small
+            className="text-danger form-text"
+          />
+        </FormText>
+        <div
+          className="text-center"
+        >
+          <Button
+            active={false}
+            className="w-100 pink-bet-button fixed-bottom jeopardy"
+            disabled={false}
+            style={
+              Object {
+                "marginTop": 20,
+              }
+            }
+            type="submit"
+            variant="primary"
+          >
+            <button
+              className="w-100 pink-bet-button fixed-bottom jeopardy btn btn-primary"
+              disabled={false}
+              style={
+                Object {
+                  "marginTop": 20,
+                }
+              }
+              type="submit"
+            >
+              Submit
+            </button>
+          </Button>
+        </div>
+      </form>
+    </Form>
+  </ReactFinalForm>
+</GenericForm>
+`;
+
+exports[`GenericForm with initial values handles location initial values 1`] = `
+<ReactFinalForm
+  initialValues={
+    Object {
+      "latitude": 1,
+      "location": Object {
+        "lat": 1,
+        "lng": 1,
+      },
+      "longitude": 1,
+    }
+  }
+  onSubmit={[Function]}
+  render={[Function]}
+/>
+`;

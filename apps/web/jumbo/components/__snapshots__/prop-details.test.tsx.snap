@@ -1,0 +1,89 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PropDetails matches snapshot 1`] = `
+<div>
+  <div>
+    <div
+      className="flex-container text-left"
+      style={
+        Object {
+          "marginBottom": 5,
+          "marginTop": 20,
+        }
+      }
+    >
+      <div>
+        <div
+          className="user-header"
+        >
+          <div
+            className="even-duller content-game"
+          >
+            <small>
+              <b>
+                test_user
+              </b>
+               asks
+            </small>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "marginBottom": 12,
+              "marginTop": 7,
+            }
+          }
+        >
+          <h3>
+            <b>
+              Prompt
+            </b>
+             
+          </h3>
+        </div>
+        <div>
+          <div
+            className="user-header even-duller"
+          >
+            <small
+              style={
+                Object {
+                  "marginTop": 3,
+                }
+              }
+            >
+              Be the first to bet on this!
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      style={
+        Object {
+          "marginBottom": 8,
+          "marginTop": 15,
+        }
+      }
+    >
+      <div
+        className="even-duller play-header"
+      >
+        <div
+          className="user-header"
+          style={
+            Object {
+              "paddingBottom": 5,
+            }
+          }
+        >
+          <small>
+            What's your prediction?
+          </small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

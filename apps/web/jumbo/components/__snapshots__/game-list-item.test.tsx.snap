@@ -1,0 +1,809 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameListItem after scoing matches snapshot 1`] = `
+<Card
+  body={false}
+  className="jumbo-card"
+>
+  <CardBody
+    className="card-body "
+    style={
+      Object {
+        "marginBottom": 0,
+      }
+    }
+  >
+    <Link
+      to="/game/1/play"
+    >
+      <div
+        style={
+          Object {
+            "paddingTop": 5,
+          }
+        }
+      >
+        <div>
+          <div
+            className="binary text-left"
+            style={
+              Object {
+                "paddingTop": 5,
+              }
+            }
+          >
+            <div
+              className="binary text-center small-details-text"
+              style={
+                Object {
+                  "marginTop": 10,
+                }
+              }
+            />
+            <h5
+              className="text-center"
+              style={
+                Object {
+                  "paddingBottom": 3,
+                  "paddingTop": 5,
+                }
+              }
+            >
+              Test
+            </h5>
+            <div
+              className="text-center even-duller"
+            >
+              <small>
+                Starting in
+                 
+                <Component
+                  endTime="2019-12-31T00:00:00Z"
+                />
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br />
+    </Link>
+    <div
+      className="text-right"
+      style={
+        Object {
+          "paddingTop": 5,
+        }
+      }
+    >
+      <div>
+        <Link
+          to="/game/1/play"
+        >
+          <Button
+            active={false}
+            className="logout-button-green text-right  w-100"
+            disabled={false}
+            type="button"
+            variant="primary"
+          >
+            <div
+              className="  text-center"
+              style={
+                Object {
+                  "padding": 5,
+                  "paddingTop": 8,
+                }
+              }
+            >
+              <b>
+                Make your free picks
+              </b>
+            </div>
+          </Button>
+        </Link>
+      </div>
+    </div>
+    <div
+      style={
+        Object {
+          "marginBottom": 15,
+          "marginTop": 15,
+        }
+      }
+    >
+      <div
+        className="small-host-text2 text-center even-duller"
+      >
+        <div
+          className="even-duller text-center"
+        >
+          <span
+            className="even-duller small-host-text"
+          >
+            <FontAwesomeIcon
+              border={false}
+              className="even-duller"
+              fixedWidth={false}
+              flip={null}
+              icon={
+                Object {
+                  "icon": Array [
+                    512,
+                    512,
+                    Array [],
+                    "f406",
+                    "M256 288c79.5 0 144-64.5 144-144S335.5 0 256 0 112 64.5 112 144s64.5 144 144 144zm128 32h-55.1c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16H128C57.3 320 0 377.3 0 448v16c0 26.5 21.5 48 48 48h416c26.5 0 48-21.5 48-48v-16c0-70.7-57.3-128-128-128z",
+                  ],
+                  "iconName": "user-alt",
+                  "prefix": "fas",
+                }
+              }
+              inverse={false}
+              listItem={false}
+              mask={null}
+              pull={null}
+              pulse={false}
+              rotation={null}
+              size={null}
+              spin={false}
+              swapOpacity={false}
+              symbol={false}
+              title=""
+              transform={null}
+            />
+               
+            test_user
+          </span>
+        </div>
+      </div>
+    </div>
+  </CardBody>
+</Card>
+`;
+
+exports[`GameListItem after scoing matches snapshot with large point difference 1`] = `
+<Card
+  body={false}
+  className="jumbo-card"
+>
+  <CardBody
+    className="card-body "
+    style={
+      Object {
+        "marginBottom": 0,
+      }
+    }
+  >
+    <Link
+      to="/game/1/play"
+    >
+      <div
+        style={
+          Object {
+            "paddingTop": 5,
+          }
+        }
+      >
+        <div>
+          <div
+            className="binary text-left"
+            style={
+              Object {
+                "paddingTop": 5,
+              }
+            }
+          >
+            <div
+              className="binary text-center small-details-text"
+              style={
+                Object {
+                  "marginTop": 10,
+                }
+              }
+            />
+            <h5
+              className="text-center"
+              style={
+                Object {
+                  "paddingBottom": 3,
+                  "paddingTop": 5,
+                }
+              }
+            >
+              Test
+            </h5>
+            <div
+              className="text-center even-duller"
+            >
+              <small>
+                Starting in
+                 
+                <Component
+                  endTime="2019-12-31T00:00:00Z"
+                />
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br />
+    </Link>
+    <div
+      className="text-right"
+      style={
+        Object {
+          "paddingTop": 5,
+        }
+      }
+    >
+      <div>
+        <Link
+          to="/game/1/play"
+        >
+          <Button
+            active={false}
+            className="logout-button-green text-right  w-100"
+            disabled={false}
+            type="button"
+            variant="primary"
+          >
+            <div
+              className="  text-center"
+              style={
+                Object {
+                  "padding": 5,
+                  "paddingTop": 8,
+                }
+              }
+            >
+              <b>
+                Make your free picks
+              </b>
+            </div>
+          </Button>
+        </Link>
+      </div>
+    </div>
+    <div
+      style={
+        Object {
+          "marginBottom": 15,
+          "marginTop": 15,
+        }
+      }
+    >
+      <div
+        className="small-host-text2 text-center even-duller"
+      >
+        <div
+          className="even-duller text-center"
+        >
+          <span
+            className="even-duller small-host-text"
+          >
+            <FontAwesomeIcon
+              border={false}
+              className="even-duller"
+              fixedWidth={false}
+              flip={null}
+              icon={
+                Object {
+                  "icon": Array [
+                    512,
+                    512,
+                    Array [],
+                    "f406",
+                    "M256 288c79.5 0 144-64.5 144-144S335.5 0 256 0 112 64.5 112 144s64.5 144 144 144zm128 32h-55.1c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16H128C57.3 320 0 377.3 0 448v16c0 26.5 21.5 48 48 48h416c26.5 0 48-21.5 48-48v-16c0-70.7-57.3-128-128-128z",
+                  ],
+                  "iconName": "user-alt",
+                  "prefix": "fas",
+                }
+              }
+              inverse={false}
+              listItem={false}
+              mask={null}
+              pull={null}
+              pulse={false}
+              rotation={null}
+              size={null}
+              spin={false}
+              swapOpacity={false}
+              symbol={false}
+              title=""
+              transform={null}
+            />
+               
+            test_user
+          </span>
+        </div>
+      </div>
+    </div>
+  </CardBody>
+</Card>
+`;
+
+exports[`GameListItem if owned by a bar matches snapshot 1`] = `
+<Card
+  body={false}
+  className="jumbo-card"
+>
+  <CardBody
+    className="card-body "
+    style={
+      Object {
+        "marginBottom": 0,
+      }
+    }
+  >
+    <Link
+      to="/game/1/play"
+    >
+      <div
+        style={
+          Object {
+            "paddingTop": 5,
+          }
+        }
+      >
+        <div>
+          <div
+            className="binary text-left"
+            style={
+              Object {
+                "paddingTop": 5,
+              }
+            }
+          >
+            <div
+              className="binary text-center small-details-text"
+              style={
+                Object {
+                  "marginTop": 10,
+                }
+              }
+            />
+            <h5
+              className="text-center"
+              style={
+                Object {
+                  "paddingBottom": 3,
+                  "paddingTop": 5,
+                }
+              }
+            >
+              Test
+            </h5>
+            <div
+              className="text-center even-duller"
+            >
+              <small>
+                Starting in
+                 
+                <Component
+                  endTime="2019-12-31T00:00:00Z"
+                />
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br />
+    </Link>
+    <div
+      className="text-right"
+      style={
+        Object {
+          "paddingTop": 5,
+        }
+      }
+    >
+      <div>
+        <Link
+          to="/game/1/play"
+        >
+          <Button
+            active={false}
+            className="logout-button-green text-right  w-100"
+            disabled={false}
+            type="button"
+            variant="primary"
+          >
+            <div
+              className="  text-center"
+              style={
+                Object {
+                  "padding": 5,
+                  "paddingTop": 8,
+                }
+              }
+            >
+              <b>
+                Make your free picks
+              </b>
+            </div>
+          </Button>
+        </Link>
+      </div>
+    </div>
+    <div
+      style={
+        Object {
+          "marginBottom": 15,
+          "marginTop": 15,
+        }
+      }
+    >
+      <div
+        className="small-host-text2 text-center even-duller"
+      >
+        <div
+          className="even-duller text-center"
+        >
+          <span
+            className="even-duller small-host-text"
+          >
+            <FontAwesomeIcon
+              border={false}
+              className="even-duller"
+              fixedWidth={false}
+              flip={null}
+              icon={
+                Object {
+                  "icon": Array [
+                    512,
+                    512,
+                    Array [],
+                    "f406",
+                    "M256 288c79.5 0 144-64.5 144-144S335.5 0 256 0 112 64.5 112 144s64.5 144 144 144zm128 32h-55.1c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16H128C57.3 320 0 377.3 0 448v16c0 26.5 21.5 48 48 48h416c26.5 0 48-21.5 48-48v-16c0-70.7-57.3-128-128-128z",
+                  ],
+                  "iconName": "user-alt",
+                  "prefix": "fas",
+                }
+              }
+              inverse={false}
+              listItem={false}
+              mask={null}
+              pull={null}
+              pulse={false}
+              rotation={null}
+              size={null}
+              spin={false}
+              swapOpacity={false}
+              symbol={false}
+              title=""
+              transform={null}
+            />
+               
+            test_user
+          </span>
+        </div>
+      </div>
+    </div>
+  </CardBody>
+  <div />
+</Card>
+`;
+
+exports[`GameListItem with a prize matches snapshot 1`] = `
+<Card
+  body={false}
+  className="jumbo-card"
+>
+  <CardBody
+    className="card-body "
+    style={
+      Object {
+        "marginBottom": 0,
+      }
+    }
+  >
+    <Link
+      to="/game/1/play"
+    >
+      <div
+        style={
+          Object {
+            "paddingTop": 5,
+          }
+        }
+      >
+        <div>
+          <div
+            className="binary text-left"
+            style={
+              Object {
+                "paddingTop": 5,
+              }
+            }
+          >
+            <div
+              className="binary text-center small-details-text"
+              style={
+                Object {
+                  "marginTop": 10,
+                }
+              }
+            />
+            <h5
+              className="text-center"
+              style={
+                Object {
+                  "paddingBottom": 3,
+                  "paddingTop": 5,
+                }
+              }
+            >
+              Test
+            </h5>
+            <div
+              className="text-center even-duller"
+            >
+              <small>
+                Starting in
+                 
+                <Component
+                  endTime="2019-12-31T00:00:00Z"
+                />
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br />
+    </Link>
+    <div
+      className="text-right"
+      style={
+        Object {
+          "paddingTop": 5,
+        }
+      }
+    >
+      <div>
+        <Link
+          to="/game/1/play"
+        >
+          <Button
+            active={false}
+            className="logout-button-green text-right  w-100"
+            disabled={false}
+            type="button"
+            variant="primary"
+          >
+            <div
+              className="  text-center"
+              style={
+                Object {
+                  "padding": 5,
+                  "paddingTop": 8,
+                }
+              }
+            >
+              <b>
+                Make your free picks
+              </b>
+            </div>
+          </Button>
+        </Link>
+      </div>
+    </div>
+    <div
+      style={
+        Object {
+          "marginBottom": 15,
+          "marginTop": 15,
+        }
+      }
+    >
+      <div
+        className="small-host-text2 text-center even-duller"
+      >
+        <div
+          className="even-duller text-center"
+        >
+          <span
+            className="even-duller small-host-text"
+          >
+            <FontAwesomeIcon
+              border={false}
+              className="even-duller"
+              fixedWidth={false}
+              flip={null}
+              icon={
+                Object {
+                  "icon": Array [
+                    512,
+                    512,
+                    Array [],
+                    "f406",
+                    "M256 288c79.5 0 144-64.5 144-144S335.5 0 256 0 112 64.5 112 144s64.5 144 144 144zm128 32h-55.1c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16H128C57.3 320 0 377.3 0 448v16c0 26.5 21.5 48 48 48h416c26.5 0 48-21.5 48-48v-16c0-70.7-57.3-128-128-128z",
+                  ],
+                  "iconName": "user-alt",
+                  "prefix": "fas",
+                }
+              }
+              inverse={false}
+              listItem={false}
+              mask={null}
+              pull={null}
+              pulse={false}
+              rotation={null}
+              size={null}
+              spin={false}
+              swapOpacity={false}
+              symbol={false}
+              title=""
+              transform={null}
+            />
+               
+            test_user
+          </span>
+        </div>
+      </div>
+    </div>
+  </CardBody>
+  <div />
+</Card>
+`;
+
+exports[`GameListItem with an end time matches snapshot 1`] = `
+<Card
+  body={false}
+  className="jumbo-card"
+>
+  <CardBody
+    className="card-body "
+    style={
+      Object {
+        "marginBottom": 0,
+      }
+    }
+  >
+    <Link
+      to="/game/1/play"
+    >
+      <div
+        style={
+          Object {
+            "paddingTop": 5,
+          }
+        }
+      >
+        <div>
+          <div
+            className="binary text-left"
+            style={
+              Object {
+                "paddingTop": 5,
+              }
+            }
+          >
+            <div
+              className="binary text-center small-details-text"
+              style={
+                Object {
+                  "marginTop": 10,
+                }
+              }
+            />
+            <h5
+              className="text-center"
+              style={
+                Object {
+                  "paddingBottom": 3,
+                  "paddingTop": 5,
+                }
+              }
+            >
+              Test
+            </h5>
+            <div
+              className="text-center even-duller"
+            >
+              <small>
+                Starting in
+                 
+                <Component
+                  endTime="2019-01-01T08:00:00Z"
+                />
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br />
+    </Link>
+    <div
+      className="text-right"
+      style={
+        Object {
+          "paddingTop": 5,
+        }
+      }
+    >
+      <div>
+        <Link
+          to="/game/1/play"
+        >
+          <Button
+            active={false}
+            className="logout-button-green text-right  w-100"
+            disabled={false}
+            type="button"
+            variant="primary"
+          >
+            <div
+              className="  text-center"
+              style={
+                Object {
+                  "padding": 5,
+                  "paddingTop": 8,
+                }
+              }
+            >
+              <b>
+                Make your free picks
+              </b>
+            </div>
+          </Button>
+        </Link>
+      </div>
+    </div>
+    <div
+      style={
+        Object {
+          "marginBottom": 15,
+          "marginTop": 15,
+        }
+      }
+    >
+      <div
+        className="small-host-text2 text-center even-duller"
+      >
+        <div
+          className="even-duller text-center"
+        >
+          <span
+            className="even-duller small-host-text"
+          >
+            <FontAwesomeIcon
+              border={false}
+              className="even-duller"
+              fixedWidth={false}
+              flip={null}
+              icon={
+                Object {
+                  "icon": Array [
+                    512,
+                    512,
+                    Array [],
+                    "f406",
+                    "M256 288c79.5 0 144-64.5 144-144S335.5 0 256 0 112 64.5 112 144s64.5 144 144 144zm128 32h-55.1c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16H128C57.3 320 0 377.3 0 448v16c0 26.5 21.5 48 48 48h416c26.5 0 48-21.5 48-48v-16c0-70.7-57.3-128-128-128z",
+                  ],
+                  "iconName": "user-alt",
+                  "prefix": "fas",
+                }
+              }
+              inverse={false}
+              listItem={false}
+              mask={null}
+              pull={null}
+              pulse={false}
+              rotation={null}
+              size={null}
+              spin={false}
+              swapOpacity={false}
+              symbol={false}
+              title=""
+              transform={null}
+            />
+               
+            test_user
+          </span>
+        </div>
+      </div>
+    </div>
+  </CardBody>
+  <div />
+</Card>
+`;

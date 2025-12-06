@@ -1,0 +1,52 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FinalFormWrapper generates the correct component and matches snapshot 1`] = `
+<ReactFinalForm
+  onSubmit={[Function]}
+  render={[Function]}
+>
+  <WrappedComponent
+    name="foobar"
+  >
+    <Field
+      name="foobar"
+    >
+      <SimpleField
+        input={
+          Object {
+            "name": "foobar",
+            "onBlur": [Function],
+            "onChange": [Function],
+            "onFocus": [Function],
+            "type": undefined,
+            "value": "",
+          }
+        }
+        meta={
+          Object {
+            "active": false,
+            "data": Object {},
+            "dirty": false,
+            "dirtySinceLastSubmit": false,
+            "error": undefined,
+            "initial": undefined,
+            "invalid": false,
+            "length": undefined,
+            "modified": false,
+            "pristine": true,
+            "submitError": undefined,
+            "submitFailed": false,
+            "submitSucceeded": false,
+            "submitting": false,
+            "touched": false,
+            "valid": true,
+            "validating": false,
+            "visited": false,
+          }
+        }
+        name="foobar"
+      />
+    </Field>
+  </WrappedComponent>
+</ReactFinalForm>
+`;

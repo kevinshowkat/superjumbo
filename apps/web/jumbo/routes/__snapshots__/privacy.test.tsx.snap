@@ -1,0 +1,314 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PrivacyRoute matches snapshot 1`] = `
+<Container
+  className="jumbo-info-pages rules-page"
+  fluid={false}
+>
+  <Container
+    fluid={false}
+  >
+    <div
+      className="play-header"
+    >
+      <div
+        className="text-left"
+      >
+        <img
+          className="left header-logo"
+          src="/static/images/wager-town-banner.png"
+        />
+      </div>
+      <div
+        className="text-right"
+      >
+        <Link
+          className="quiet-link"
+          to="/throne-room"
+        >
+          <FontAwesomeIcon
+            border={false}
+            className="spinner-pink"
+            fixedWidth={false}
+            flip={null}
+            icon={
+              Object {
+                "icon": Array [
+                  352,
+                  512,
+                  Array [],
+                  "f00d",
+                  "M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z",
+                ],
+                "iconName": "times",
+                "prefix": "fas",
+              }
+            }
+            inverse={false}
+            listItem={false}
+            mask={null}
+            pull={null}
+            pulse={false}
+            rotation={null}
+            size="lg"
+            spin={false}
+            swapOpacity={false}
+            symbol={false}
+            title=""
+            transform={null}
+          />
+        </Link>
+      </div>
+    </div>
+    <h2
+      className="text-left binary"
+    >
+      Privacy
+    </h2>
+    <h5
+      className="text-left nav-color-dull"
+    >
+      Our Privacy Policy
+    </h5>
+    <br />
+    <h3>
+      1. SCOPE OF PRIVACY POLICY
+    </h3>
+    <p>
+      Wager Town™ is committed to protecting your privacy in conjunction with the use of its website. This privacy policy describes, among other things, the types of information collected about you when you visit our website, how your information may be used and disclosed, how you can control the use of your information, and how your information is protected. It shall be interpreted in conjunction with our
+       
+      <a
+        href="/tos"
+      >
+         Terms of Service. 
+      </a>
+      By using our website and/or service, you consent to the worldwide, perpetual collection, transfer, manipulation, storage, disclosure and other use of your information as described in this Privacy Policy. Please note that any content you put on our webpage is considered personally identifiable information pursuant to our policy and may be republished by us.
+    </p>
+    <h3>
+      2. INFORMATION COLLECTED BY US AND ITS USE 
+    </h3>
+    <p>
+      You are not generally required to provide information about yourself when you visit our website. However, should you wish to register for certain services, access certain content, or directly contact the website, you may be asked for some or more of the following information: • Contact information, such as your name, email address, postal address, zip code, phone number, and other related information • User name, password, and password hint questions • Location/domicile • Age and date of birth • Other demographic information such as gender and job information • Information for maintaining a public profile • Preferred means of communication • Information related to any other correspondence you send to us In addition, should you wish to use certain of our services, you may be asked to provide the following: • Payment verification information, such as credit card number or PayPal account number and the email address linked to your PayPal account • Social security number or comparable national identifier • Other information as related to processing your payment and confirming your payment information, age and location Finally, should you win any of our contests, you may be asked to provide the following: • Relevant information about yourself needed to assist us in marketing future contests • Information required to provide the proper tax forms related to your winnings
+    </p>
+    <h3>
+      3. INFORMATION COLLECTED AUTOMATICALLY IN CONJUNCTION WITH THIRD PARTIES
+    </h3>
+    <p>
+      The following information may be collected automatically from all visitors to the website by either us or third parties acting on our behalf and may be used for internal customer tracking and business purposes, as well as any other purposes to support our business and comply with matters of law: • Your browser type and operating system • Your Internet Protocol (“IP”) address • Sites you visited before and after visiting our site • Web pages and advertisements you view and links you click on from our site • Other unique identifiers, including mobile device identification numbers that can identify the physical location of your device in accordance with applicable law • Information collected through cookies, web beacons and other technologies • Standard server log information • Other information collected naturally by Google Analytics and similar programs
+    </p>
+    <h3>
+      4. HOW WE SHARE AND DISCLOSE YOUR INFORMATION
+    </h3>
+    <p>
+      We only use payment and identity verification information (such as credit card numbers, driver’s license numbers and social security numbers, or comparable national identifiers as necessary): for completing particular transactions; if we believe that it is reasonably necessary to comply with a law, regulation or legal request; to protect the safety of any person; to protect the intellectual property rights of others; to address fraud, security or technical issues; or to protect our rights or property. All other information collected about you may be used for a wide range of other purposes, including to fulfill requests for services, to enable you to participate in contests and polls, to analyze the demographics of our customer base, to customize content and advertising to your needs, to market our brand, contests and winners, to share with actual and potential sponsors for joint marketing purposes, to share with, or sell to, third parties to the extent permitted by law, to prevent potentially prohibited or illegal use of our site and services or use of our site and services in a manner that would violate the Terms of Service, and for any other purpose disclosed to you, or reasonably known by you, at the time we collect the information.
+    </p>
+    <h3>
+      5. CHANGING AND REMOVING INFORMATION
+    </h3>
+    <p>
+      If you choose to share information with us, you may have the opportunity to update that information on our website or by contacting us at the following address: tos@wager.town. If you ask us to shut down your account or delete your information, we will disable your account within a reasonable period of time. Please note, however, that we may retain certain information about you to satisfy both our legal and security obligations. For example, some of your information may remain in backup storage even if you ask for it to be deleted. In some cases you may be entitled under local laws to access or object to the processing of information that we hold relating to you.
+    </p>
+    <h3>
+      6. PASSWORD PROTECTION
+    </h3>
+    <p>
+      We are committed to protecting your information. All password protected sections of the website are encrypted with standard security measures. All user profiles and payment screens are password protected.
+    </p>
+    <h3>
+      7. CALIFORNIA USERS
+    </h3>
+    <p>
+      Residents of the State of California may request a list of all third parties to which Wager Town™ has disclosed certain information during the previous year for direct marketing purposes. If you are a California resident and want such a list, please contact us at the following address: tos@wager.town. For all requests, you must put the statement “Your California Privacy Rights” in the body of the request, as well as include your name, street address, city, state and zip code. Please note that we will not accept requests via the telephone, mail or facsimile, and we are not responsible for notices that are not labeled or otherwise improperly sent, or which have other incorrect information.
+    </p>
+    <h3>
+      8. USERS IN THE EUROPEAN ECONOMIC AREA
+    </h3>
+    <p>
+      The European Union’s General Data Privacy Regulation took effect on May 25, 2018, and it is intended to protect the data of European Union data subjects. If you are a resident of the European Economic Area (“EEA”), or are accessing this site from within the EEA, you may have the right to request: access; correction; deletion; portability; and restriction or objection to processing, of your personal data, from us. To make any of these requests, please contact: tos@wager.town.
+    </p>
+    <h3>
+      9. INTERNATIONAL USERS
+    </h3>
+    <p>
+      Our website is hosted in the United States and is intended for and directed to users in the United States. If you are a user accessing the website from the European Union, Asia, or any other region with laws or regulations governing personal data collection, use, and disclosure that differ from the laws of the United States, please be advised that through your continued use of our website, you consent to jurisdiction in the United States and exclusively United States choice of law pursuant to our Terms of Service. Further, pursuant to U.S. law, this notice and our Terms of Service, you are hereby transferring your personal information to the United States and you consent to that transfer.
+    </p>
+    <h3>
+      10. OUR POLICY TOWARD MINORS
+    </h3>
+    <p>
+      Our website is not for the use of minors. If we learn that we have collected personal information from anyone under the age of majority, we will delete that information as quickly as possible. If you believe that we might have any information from someone under the age of majority, please contact us at tos@wager.town. In those instances where Wager Town™ has actual knowledge that it has collected information from a minor, it will comply with all applicable laws including the U.S. Children’s Online Privacy Protection Act, which applies to the collection of information from children under the age of 13.
+    </p>
+    <h3>
+      11. USER GENERATED CONTENT
+    </h3>
+    <p>
+      Certain aspects of our site may enable users to submit their own content for contests, blogs, message boards and other function. Publication of any such content is subject to our Terms of Service. Please remember that any information you disclose, as well as any video and audio images you provide, becomes public information and thus you should exercise caution when considering what information to disclose in this manner. We cannot necessarily prevent such information from being used in a manner that may violate this Privacy Policy, the law or your personal privacy and safety.
+    </p>
+    <h3>
+      12. THIRD PARTY SITES
+    </h3>
+    <p>
+      When you select a link to a third party website (for example, if you link to PayPal in order to pay for a service or product), you will be leaving our site. Any information that you disclose to a third party site will be governed by that site’s privacy policy.
+    </p>
+    <h3>
+      13. MERGER, ACQUISITION SALE OR BANKRUPTCY
+    </h3>
+    <p>
+      In the event that Wager Town™ is involved in a merger, acquisition, sale, bankruptcy, or other reorganization related transaction (e.g., insolvency, reorganization, assignment for the benefit of creditors, or any other transaction changing either ownership or control of the company), there may be a disclosure of your personally identifiable information to another entity that is related to that transaction or event. We cannot control the manner in which that information is treated, transferred, protected, or used by such other entity.
+    </p>
+    <h3>
+      14. CHANGES TO THIS POLICY
+    </h3>
+    <p>
+      We may change this Privacy Policy pursuant to the procedures outlined in our Terms of Service. Unless otherwise noted, our current Privacy Policy applies to all information that we have about you and your account. If we make changes to this Privacy Policy we will notify you by publication here. By continuing to access or use the Service after such changes take effect, you agree to be bound by the revised Privacy Policy.
+    </p>
+    <h3>
+      15. QUESTIONS ABOUT THIS POLICY
+    </h3>
+    <p>
+      If you have any questions regarding this Privacy Policy please contact us at tos@wager.town and we will make an effort to respond within a reasonable time period. In addition, you may submit questions or comments using the postal address below:
+    </p>
+    <p>
+      Super Jumbo, Inc 244 Fifth Avenue, Suite 1279 New York, N.Y. 10001
+    </p>
+    <br />
+    <br />
+    <div
+      className="text-center"
+    >
+      <withRouter(LinkContainer)
+        to="/"
+      >
+        <Button
+          active={false}
+          className="w-75 logout-button"
+          disabled={false}
+          type="button"
+          variant="primary"
+        >
+          Go Home
+        </Button>
+      </withRouter(LinkContainer)>
+    </div>
+    <br />
+    <div
+      className="text-center social-links"
+    >
+      <br />
+      <br />
+      <a
+        href="https://www.facebook.com/wagertownusa"
+      >
+        <FontAwesomeIcon
+          border={false}
+          className="even-duller"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                512,
+                512,
+                Array [],
+                "f09a",
+                "M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z",
+              ],
+              "iconName": "facebook",
+              "prefix": "fab",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size="2x"
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+      </a>
+            
+      <a
+        href="http://twitter.com/wagertownusa/"
+      >
+        <FontAwesomeIcon
+          border={false}
+          className="even-duller"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                512,
+                512,
+                Array [],
+                "f099",
+                "M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z",
+              ],
+              "iconName": "twitter",
+              "prefix": "fab",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size="2x"
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+      </a>
+            
+      <a
+        href="mailto:support@wager.town"
+      >
+        <FontAwesomeIcon
+          border={false}
+          className="even-duller"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                512,
+                512,
+                Array [],
+                "f0e0",
+                "M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z",
+              ],
+              "iconName": "envelope",
+              "prefix": "fas",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size="2x"
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+      </a>
+      <p
+        className="nav-color-dull small text-center"
+      >
+        Super Jumbo, Inc © 2020
+      </p>
+    </div>
+  </Container>
+</Container>
+`;

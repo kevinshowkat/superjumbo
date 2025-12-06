@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GroupList matches snapshot 1`] = `
+<CardDeck
+  className="jumbo-card-deck"
+>
+  <Card
+    body={false}
+    className="jumbo-card"
+    key="0"
+  >
+    <CardImg
+      height="175"
+      src=""
+      variant="top"
+      width="300"
+    />
+    <CardBody>
+      <CardTitle>
+        <Link
+          className="stretched-link quiet-link"
+          to="/team/1"
+        >
+          Test group
+        </Link>
+      </CardTitle>
+    </CardBody>
+    <CardFooter>
+      <small
+        className="text-muted"
+      >
+        0
+         member
+        s
+      </small>
+    </CardFooter>
+  </Card>
+</CardDeck>
+`;

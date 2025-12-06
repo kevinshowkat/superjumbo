@@ -1,0 +1,25 @@
+{
+  "extends": ["tslint:recommended", "tslint-config-prettier"],
+  "rules": {
+    "interface-name": [true, "never-prefix"],
+    "ordered-imports": [
+      true,
+      {
+        "grouped-imports": true,
+        "groups": [
+          { "name": "Non js files", "match": "\\.css", "order": 40 },
+          {
+            "name": "parent directories",
+            "match": "(^\\.\\.)|(^jumbo)",
+            "order": 20
+          },
+          { "name": "current directory", "match": "^\\.", "order": 30 },
+          { "name": "libraries", "match": ".*", "order": 10 }
+        ]
+      }
+    ]
+  },
+  "linterOptions": {
+    "exclude": ["packages/**/*.ts"]
+  }
+}

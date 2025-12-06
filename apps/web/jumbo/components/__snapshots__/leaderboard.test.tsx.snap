@@ -1,0 +1,198 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Leaderboard matches snapshot 1`] = `
+<div>
+  <Bootstrap(Table)
+    className="leaderboard table-sm"
+    style={
+      Object {
+        "padding": 5,
+      }
+    }
+  >
+    <thead>
+      <tr
+        className="small tr-small"
+      >
+        <th
+          className="small star-opacity"
+        >
+          <span
+            className="star-opacity"
+          >
+            #
+          </span>
+        </th>
+        <th
+          className="star-opacity small"
+        >
+          <FontAwesomeIcon
+            border={false}
+            className="star-opacity"
+            fixedWidth={false}
+            flip={null}
+            icon={
+              Object {
+                "icon": Array [
+                  448,
+                  512,
+                  Array [],
+                  "f007",
+                  "M224 256c70.7 0 128-57.3 128-128S294.7 0 224 0 96 57.3 96 128s57.3 128 128 128zm89.6 32h-16.7c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16h-16.7C60.2 288 0 348.2 0 422.4V464c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48v-41.6c0-74.2-60.2-134.4-134.4-134.4z",
+                ],
+                "iconName": "user",
+                "prefix": "fas",
+              }
+            }
+            inverse={false}
+            listItem={false}
+            mask={null}
+            pull={null}
+            pulse={false}
+            rotation={null}
+            size={null}
+            spin={false}
+            swapOpacity={false}
+            symbol={false}
+            title=""
+            transform={null}
+          />
+        </th>
+        <th>
+          <FontAwesomeIcon
+            border={false}
+            className="star-opacity"
+            fixedWidth={false}
+            flip={null}
+            icon={
+              Object {
+                "icon": Array [
+                  576,
+                  512,
+                  Array [],
+                  "f4d3",
+                  "M560 224h-29.5c-8.8-20-21.6-37.7-37.4-52.5L512 96h-32c-29.4 0-55.4 13.5-73 34.3-7.6-1.1-15.1-2.3-23-2.3H256c-77.4 0-141.9 55-156.8 128H56c-14.8 0-26.5-13.5-23.5-28.8C34.7 215.8 45.4 208 57 208h1c3.3 0 6-2.7 6-6v-20c0-3.3-2.7-6-6-6-28.5 0-53.9 20.4-57.5 48.6C-3.9 258.8 22.7 288 56 288h40c0 52.2 25.4 98.1 64 127.3V496c0 8.8 7.2 16 16 16h64c8.8 0 16-7.2 16-16v-48h128v48c0 8.8 7.2 16 16 16h64c8.8 0 16-7.2 16-16v-80.7c11.8-8.9 22.3-19.4 31.3-31.3H560c8.8 0 16-7.2 16-16V240c0-8.8-7.2-16-16-16zm-128 64c-8.8 0-16-7.2-16-16s7.2-16 16-16 16 7.2 16 16-7.2 16-16 16zM256 96h128c5.4 0 10.7.4 15.9.8 0-.3.1-.5.1-.8 0-53-43-96-96-96s-96 43-96 96c0 2.1.5 4.1.6 6.2 15.2-3.9 31-6.2 47.4-6.2z",
+                ],
+                "iconName": "piggy-bank",
+                "prefix": "fas",
+              }
+            }
+            inverse={false}
+            listItem={false}
+            mask={null}
+            pull={null}
+            pulse={false}
+            rotation={null}
+            size={null}
+            spin={false}
+            swapOpacity={false}
+            symbol={false}
+            title=""
+            transform={null}
+          />
+        </th>
+      </tr>
+    </thead>
+    <tbody
+      className="nav-love"
+    >
+      <tr
+        className="winner"
+        key="0"
+      >
+        <td
+          className="small column-med"
+        >
+          <div
+            className="small"
+          >
+            <h3
+              className="wager"
+            >
+              🐐
+            </h3>
+          </div>
+        </td>
+        <td
+          className=""
+        >
+          <div
+            className="user-header nav-love big-wager-text"
+          >
+            <div>
+              <b>
+                test_user
+              </b>
+            </div>
+          </div>
+          <div
+            className="text-left small-host-text user-header"
+            style={
+              Object {
+                "paddingTop": 5,
+              }
+            }
+          >
+            <StatsFragment
+              render={[Function]}
+              statDefinition={
+                Object {
+                  "name": "hit_ratio_this_week",
+                  "user": 1,
+                }
+              }
+            />
+            <StatsFragment
+              render={[Function]}
+              statDefinition={
+                Object {
+                  "name": "score_per_game_this_week",
+                  "user": 1,
+                }
+              }
+            />
+            <span
+              className="even-duller small"
+            >
+                |  
+            </span>
+            <StatsFragment
+              render={[Function]}
+              statDefinition={
+                Object {
+                  "name": "weekly_games_total",
+                  "user": 1,
+                }
+              }
+            />
+            <span
+              className="even-duller small"
+            >
+                GP
+            </span>
+          </div>
+        </td>
+        <td>
+          <div>
+            <span
+              className="nav-love small-details-text"
+            >
+              $
+              1.00
+            </span>
+            <StatsFragment
+              render={[Function]}
+              statDefinition={
+                Object {
+                  "name": "yesterday_change_pct",
+                  "user": 1,
+                }
+              }
+            />
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </Bootstrap(Table)>
+</div>
+`;

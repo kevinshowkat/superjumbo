@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HardcodedPropForm matches snapshot 1`] = `
+<GenericForm
+  fields={
+    Array [
+      Object {
+        "label": "You asked:",
+        "name": "prompt",
+        "placeholder": "Start your question with 'Will'",
+      },
+    ]
+  }
+  onSubmit={[Function]}
+  submitLabel="add question"
+/>
+`;

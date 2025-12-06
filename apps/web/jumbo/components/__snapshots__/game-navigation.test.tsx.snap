@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameNavigation matches snapshot 1`] = `
+<div>
+  <ButtonGroup
+    role="group"
+    toggle={false}
+    vertical={true}
+  >
+    <span />
+  </ButtonGroup>
+</div>
+`;

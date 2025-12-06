@@ -1,0 +1,1207 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameDetailsRoute matches snapshot 1`] = `
+<Fragment>
+  <Link
+    className="quiet-link"
+    to="/game/1/play"
+  >
+    <h5
+      className="text-left spinner-pink"
+    >
+      <div>
+        <FontAwesomeIcon
+          border={false}
+          className="spinner-pink"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                320,
+                512,
+                Array [],
+                "f053",
+                "M34.52 239.03L228.87 44.69c9.37-9.37 24.57-9.37 33.94 0l22.67 22.67c9.36 9.36 9.37 24.52.04 33.9L131.49 256l154.02 154.75c9.34 9.38 9.32 24.54-.04 33.9l-22.67 22.67c-9.37 9.37-24.57 9.37-33.94 0L34.52 272.97c-9.37-9.37-9.37-24.57 0-33.94z",
+              ],
+              "iconName": "chevron-left",
+              "prefix": "fas",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size="lg"
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+      </div>
+    </h5>
+  </Link>
+  <Container
+    fluid={false}
+  >
+    <div>
+      <h4
+        className="text-left nav-color"
+        style={
+          Object {
+            "marginTop": 10,
+          }
+        }
+      >
+        <span
+          className="binary"
+        >
+          Audience Insights
+        </span>
+      </h4>
+      <span
+        className="even-duller"
+      >
+        For 
+        Test
+      </span>
+      <Alert
+        alertKey="propt2"
+        className="alert-custom"
+        style={
+          Object {
+            "marginTop": 20,
+          }
+        }
+      >
+        <span
+          className="small-details-text nav-love"
+        >
+          <b
+            className="nav-love"
+          >
+              % Wagers on Yes
+          </b>
+           
+          indicates how many players think this will be graded as a
+           
+          <b>
+            Yes
+          </b>
+          <br />
+          <div
+            style={
+              Object {
+                "marginTop": 10,
+              }
+            }
+          >
+            <b
+              className="nav-love"
+            >
+              欄  % Wagered on Yes
+            </b>
+             
+            shows you how confident players think this will graded as a
+             
+            <b>
+              Yes
+            </b>
+          </div>
+          <div
+            style={
+              Object {
+                "marginTop": 10,
+              }
+            }
+          >
+            <b
+              className="nav-love"
+            >
+                A high % Diff
+            </b>
+             may indicate a smart betting opportunity on 
+            <b>
+              Yes
+            </b>
+          </div>
+        </span>
+      </Alert>
+      <br />
+      <Bootstrap(Table)
+        className="table-sm leaderboard"
+      >
+        <thead>
+          <tr
+            className="small"
+          >
+            <th
+              className="text-left"
+            >
+              <span
+                className="even-duller small"
+              >
+                Question
+              </span>
+            </th>
+            <th
+              className="nav-color text-left small"
+            >
+              <span
+                className="even-duller"
+              >
+                % Wagers on Yes
+              </span>
+            </th>
+            <th
+              className="nav-color text-left small"
+            >
+              <span
+                className="even-duller"
+              >
+                % Wagered on Yes
+              </span>
+            </th>
+            <th
+              className="text-left small"
+            >
+              <span
+                className="even-duller"
+              >
+                Bonus
+              </span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr
+            key="0"
+          >
+            <td
+              className="content-44 nav-color-dull align-middle"
+            >
+              <span
+                className="align-middle small nav-love"
+              >
+                Prompt
+              </span>
+            </td>
+            <td
+              className="td-positive"
+              style={
+                Object {
+                  "width": "18%",
+                }
+              }
+            >
+              <ProgressBar
+                animated={false}
+                className="game-insights-bars"
+                isChild={false}
+                max={100}
+                min={0}
+                srOnly={false}
+                striped={false}
+                variant="success"
+              />
+              <small
+                className="text-left binary"
+              >
+                %
+              </small>
+            </td>
+            <td
+              className="td-positive"
+              style={
+                Object {
+                  "width": "18%",
+                }
+              }
+            >
+              <ProgressBar
+                animated={false}
+                className="game-insights-bars"
+                isChild={false}
+                max={100}
+                min={0}
+                srOnly={false}
+                striped={false}
+                variant="success"
+              />
+              <small
+                className="text-left binary"
+              >
+                %
+              </small>
+            </td>
+            <td
+              className="small"
+            >
+              <b>
+                0
+              </b>
+            </td>
+          </tr>
+        </tbody>
+      </Bootstrap(Table)>
+    </div>
+  </Container>
+</Fragment>
+`;
+
+exports[`GameDetailsRoute matches snapshot with no props 1`] = `
+<Fragment>
+  <Link
+    className="quiet-link"
+    to="/game/1/play"
+  >
+    <h5
+      className="text-left spinner-pink"
+    >
+      <div>
+        <FontAwesomeIcon
+          border={false}
+          className="spinner-pink"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                320,
+                512,
+                Array [],
+                "f053",
+                "M34.52 239.03L228.87 44.69c9.37-9.37 24.57-9.37 33.94 0l22.67 22.67c9.36 9.36 9.37 24.52.04 33.9L131.49 256l154.02 154.75c9.34 9.38 9.32 24.54-.04 33.9l-22.67 22.67c-9.37 9.37-24.57 9.37-33.94 0L34.52 272.97c-9.37-9.37-9.37-24.57 0-33.94z",
+              ],
+              "iconName": "chevron-left",
+              "prefix": "fas",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size="lg"
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+      </div>
+    </h5>
+  </Link>
+  <Container
+    fluid={false}
+  >
+    <div>
+      <h4
+        className="text-left nav-color"
+        style={
+          Object {
+            "marginTop": 10,
+          }
+        }
+      >
+        <span
+          className="binary"
+        >
+          Audience Insights
+        </span>
+      </h4>
+      <span
+        className="even-duller"
+      >
+        For 
+        Test
+      </span>
+      <Alert
+        alertKey="propt2"
+        className="alert-custom"
+        style={
+          Object {
+            "marginTop": 20,
+          }
+        }
+      >
+        <span
+          className="small-details-text nav-love"
+        >
+          <b
+            className="nav-love"
+          >
+              % Wagers on Yes
+          </b>
+           
+          indicates how many players think this will be graded as a
+           
+          <b>
+            Yes
+          </b>
+          <br />
+          <div
+            style={
+              Object {
+                "marginTop": 10,
+              }
+            }
+          >
+            <b
+              className="nav-love"
+            >
+              欄  % Wagered on Yes
+            </b>
+             
+            shows you how confident players think this will graded as a
+             
+            <b>
+              Yes
+            </b>
+          </div>
+          <div
+            style={
+              Object {
+                "marginTop": 10,
+              }
+            }
+          >
+            <b
+              className="nav-love"
+            >
+                A high % Diff
+            </b>
+             may indicate a smart betting opportunity on 
+            <b>
+              Yes
+            </b>
+          </div>
+        </span>
+      </Alert>
+      <br />
+      <Bootstrap(Table)
+        className="table-sm leaderboard"
+      >
+        <thead>
+          <tr
+            className="small"
+          >
+            <th
+              className="text-left"
+            >
+              <span
+                className="even-duller small"
+              >
+                Question
+              </span>
+            </th>
+            <th
+              className="nav-color text-left small"
+            >
+              <span
+                className="even-duller"
+              >
+                % Wagers on Yes
+              </span>
+            </th>
+            <th
+              className="nav-color text-left small"
+            >
+              <span
+                className="even-duller"
+              >
+                % Wagered on Yes
+              </span>
+            </th>
+            <th
+              className="text-left small"
+            >
+              <span
+                className="even-duller"
+              >
+                Bonus
+              </span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              No Props added yet
+            </td>
+          </tr>
+        </tbody>
+      </Bootstrap(Table)>
+    </div>
+  </Container>
+</Fragment>
+`;
+
+exports[`GameDetailsRoute matches snapshot without being game owner 1`] = `
+<Fragment>
+  <Link
+    className="quiet-link"
+    to="/game/1/play"
+  >
+    <h5
+      className="text-left spinner-pink"
+    >
+      <div>
+        <FontAwesomeIcon
+          border={false}
+          className="spinner-pink"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                320,
+                512,
+                Array [],
+                "f053",
+                "M34.52 239.03L228.87 44.69c9.37-9.37 24.57-9.37 33.94 0l22.67 22.67c9.36 9.36 9.37 24.52.04 33.9L131.49 256l154.02 154.75c9.34 9.38 9.32 24.54-.04 33.9l-22.67 22.67c-9.37 9.37-24.57 9.37-33.94 0L34.52 272.97c-9.37-9.37-9.37-24.57 0-33.94z",
+              ],
+              "iconName": "chevron-left",
+              "prefix": "fas",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size="lg"
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+      </div>
+    </h5>
+  </Link>
+  <Container
+    fluid={false}
+  >
+    <div>
+      <h4
+        className="text-left nav-color"
+        style={
+          Object {
+            "marginTop": 10,
+          }
+        }
+      >
+        <span
+          className="binary"
+        >
+          Audience Insights
+        </span>
+      </h4>
+      <span
+        className="even-duller"
+      >
+        For 
+        Test
+      </span>
+      <Alert
+        alertKey="propt2"
+        className="alert-custom"
+        style={
+          Object {
+            "marginTop": 20,
+          }
+        }
+      >
+        <span
+          className="small-details-text nav-love"
+        >
+          <b
+            className="nav-love"
+          >
+              % Wagers on Yes
+          </b>
+           
+          indicates how many players think this will be graded as a
+           
+          <b>
+            Yes
+          </b>
+          <br />
+          <div
+            style={
+              Object {
+                "marginTop": 10,
+              }
+            }
+          >
+            <b
+              className="nav-love"
+            >
+              欄  % Wagered on Yes
+            </b>
+             
+            shows you how confident players think this will graded as a
+             
+            <b>
+              Yes
+            </b>
+          </div>
+          <div
+            style={
+              Object {
+                "marginTop": 10,
+              }
+            }
+          >
+            <b
+              className="nav-love"
+            >
+                A high % Diff
+            </b>
+             may indicate a smart betting opportunity on 
+            <b>
+              Yes
+            </b>
+          </div>
+        </span>
+      </Alert>
+      <br />
+      <Bootstrap(Table)
+        className="table-sm leaderboard"
+      >
+        <thead>
+          <tr
+            className="small"
+          >
+            <th
+              className="text-left"
+            >
+              <span
+                className="even-duller small"
+              >
+                Question
+              </span>
+            </th>
+            <th
+              className="nav-color text-left small"
+            >
+              <span
+                className="even-duller"
+              >
+                % Wagers on Yes
+              </span>
+            </th>
+            <th
+              className="nav-color text-left small"
+            >
+              <span
+                className="even-duller"
+              >
+                % Wagered on Yes
+              </span>
+            </th>
+            <th
+              className="text-left small"
+            >
+              <span
+                className="even-duller"
+              >
+                Bonus
+              </span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              No Props added yet
+            </td>
+          </tr>
+        </tbody>
+      </Bootstrap(Table)>
+    </div>
+  </Container>
+</Fragment>
+`;
+
+exports[`GameDetailsRoute with scores with a group score 1`] = `
+<Fragment>
+  <Link
+    className="quiet-link"
+    to="/inbox"
+  >
+    <h5
+      className="text-left spinner-pink"
+    >
+      <div>
+        <FontAwesomeIcon
+          border={false}
+          className="spinner-pink"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                320,
+                512,
+                Array [],
+                "f053",
+                "M34.52 239.03L228.87 44.69c9.37-9.37 24.57-9.37 33.94 0l22.67 22.67c9.36 9.36 9.37 24.52.04 33.9L131.49 256l154.02 154.75c9.34 9.38 9.32 24.54-.04 33.9l-22.67 22.67c-9.37 9.37-24.57 9.37-33.94 0L34.52 272.97c-9.37-9.37-9.37-24.57 0-33.94z",
+              ],
+              "iconName": "chevron-left",
+              "prefix": "fas",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size="lg"
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+      </div>
+    </h5>
+  </Link>
+  <Container
+    fluid={false}
+  >
+    <div>
+      <br />
+      <h5
+        className="text-center nav-love"
+        style={
+          Object {
+            "marginTop": 10,
+          }
+        }
+      >
+        Test
+         - Results
+      </h5>
+      <div
+        className="text-center even-duller small-details-text"
+        style={
+          Object {
+            "marginTop": 5,
+          }
+        }
+      >
+        All thanks to 
+        <b
+          className="nav-love"
+        >
+          test_user
+        </b>
+         for hosting!
+      </div>
+      <br />
+      <div>
+        <div>
+          <div
+            className="even-duller text-left small-details-text"
+          >
+            <b>
+              Question Summary
+            </b>
+          </div>
+          <Bootstrap(Table)
+            className="table-sm leaderboard"
+            style={
+              Object {
+                "marginTop": 10,
+              }
+            }
+          >
+            <thead>
+              <tr
+                className="small"
+              >
+                <th
+                  className="text-left"
+                >
+                  <span
+                    className="even-duller small"
+                  >
+                    Question
+                  </span>
+                </th>
+                <th
+                  className="text-left small"
+                >
+                  <span
+                    className="even-duller"
+                  >
+                    Final Odds
+                  </span>
+                </th>
+                <th
+                  className="nav-color text-left small"
+                >
+                  <span
+                    className="even-duller"
+                  >
+                    Graded
+                  </span>
+                </th>
+                <th
+                  className="nav-color text-left small"
+                >
+                  <span
+                    className="even-duller"
+                  >
+                    % Picks on Yes
+                  </span>
+                </th>
+                <th
+                  className="nav-color text-left small"
+                >
+                  <span
+                    className="even-duller"
+                  >
+                    % Wagered on Yes
+                  </span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  No Props added yet
+                </td>
+              </tr>
+            </tbody>
+          </Bootstrap(Table)>
+          <Alert
+            alertKey="discord-contest1"
+            className="alert-custom-blue"
+          >
+            <span
+              className="small-details-text buy-icon"
+            >
+              See an incorrectly graded question?
+               
+              <a
+                href="https://discord.gg/VC7bzvdYGD"
+              >
+                <u
+                  className="buy-icon"
+                >
+                  Join our Discord
+                </u>
+              </a>
+               
+              and let one of the mods know.
+            </span>
+          </Alert>
+          <br />
+          <div
+            className="even-duller text-left small-details-text"
+          >
+            <b>
+              Player Stats
+            </b>
+          </div>
+           
+        </div>
+        <Bootstrap(Table)
+          className="table-sm leaderboard"
+          style={
+            Object {
+              "marginTop": 10,
+            }
+          }
+        >
+          <thead>
+            <tr
+              className="small even-duller"
+            >
+              <th
+                className="even-duller"
+              >
+                <FontAwesomeIcon
+                  border={false}
+                  className="even-duller"
+                  fixedWidth={false}
+                  flip={null}
+                  icon={
+                    Object {
+                      "icon": Array [
+                        448,
+                        512,
+                        Array [],
+                        "f007",
+                        "M224 256c70.7 0 128-57.3 128-128S294.7 0 224 0 96 57.3 96 128s57.3 128 128 128zm89.6 32h-16.7c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16h-16.7C60.2 288 0 348.2 0 422.4V464c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48v-41.6c0-74.2-60.2-134.4-134.4-134.4z",
+                      ],
+                      "iconName": "user",
+                      "prefix": "fas",
+                    }
+                  }
+                  inverse={false}
+                  listItem={false}
+                  mask={null}
+                  pull={null}
+                  pulse={false}
+                  rotation={null}
+                  size={null}
+                  spin={false}
+                  swapOpacity={false}
+                  symbol={false}
+                  title=""
+                  transform={null}
+                />
+              </th>
+              <th
+                className="text-center"
+              >
+                 
+                <FontAwesomeIcon
+                  border={false}
+                  className="even-duller"
+                  fixedWidth={false}
+                  flip={null}
+                  icon={
+                    Object {
+                      "icon": Array [
+                        512,
+                        512,
+                        Array [],
+                        "f11e",
+                        "M243.2 189.9V258c26.1 5.9 49.3 15.6 73.6 22.3v-68.2c-26-5.8-49.4-15.5-73.6-22.2zm223.3-123c-34.3 15.9-76.5 31.9-117 31.9C296 98.8 251.7 64 184.3 64c-25 0-47.3 4.4-68 12 2.8-7.3 4.1-15.2 3.6-23.6C118.1 24 94.8 1.2 66.3 0 34.3-1.3 8 24.3 8 56c0 19 9.5 35.8 24 45.9V488c0 13.3 10.7 24 24 24h16c13.3 0 24-10.7 24-24v-94.4c28.3-12.1 63.6-22.1 114.4-22.1 53.6 0 97.8 34.8 165.2 34.8 48.2 0 86.7-16.3 122.5-40.9 8.7-6 13.8-15.8 13.8-26.4V95.9c.1-23.3-24.2-38.8-45.4-29zM169.6 325.5c-25.8 2.7-50 8.2-73.6 16.6v-70.5c26.2-9.3 47.5-15 73.6-17.4zM464 191c-23.6 9.8-46.3 19.5-73.6 23.9V286c24.8-3.4 51.4-11.8 73.6-26v70.5c-25.1 16.1-48.5 24.7-73.6 27.1V286c-27 3.7-47.9 1.5-73.6-5.6v67.4c-23.9-7.4-47.3-16.7-73.6-21.3V258c-19.7-4.4-40.8-6.8-73.6-3.8v-70c-22.4 3.1-44.6 10.2-73.6 20.9v-70.5c33.2-12.2 50.1-19.8 73.6-22v71.6c27-3.7 48.4-1.3 73.6 5.7v-67.4c23.7 7.4 47.2 16.7 73.6 21.3v68.4c23.7 5.3 47.6 6.9 73.6 2.7V143c27-4.8 52.3-13.6 73.6-22.5z",
+                      ],
+                      "iconName": "flag-checkered",
+                      "prefix": "fas",
+                    }
+                  }
+                  inverse={false}
+                  listItem={false}
+                  mask={null}
+                  pull={null}
+                  pulse={false}
+                  rotation={null}
+                  size={null}
+                  spin={false}
+                  swapOpacity={false}
+                  symbol={false}
+                  title=""
+                  transform={null}
+                />
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <withRouter(LinkContainer)
+              key="0"
+              to="/game/1/details/1"
+            >
+              <tr>
+                <td>
+                  Test group
+                </td>
+                <td>
+                  10
+                </td>
+              </tr>
+            </withRouter(LinkContainer)>
+          </tbody>
+        </Bootstrap(Table)>
+        <div
+          className="text-center small"
+        />
+      </div>
+    </div>
+  </Container>
+</Fragment>
+`;
+
+exports[`GameDetailsRoute with scores with a malformed score 1`] = `
+<Fragment>
+  <Link
+    className="quiet-link"
+    to="/inbox"
+  >
+    <h5
+      className="text-left spinner-pink"
+    >
+      <div>
+        <FontAwesomeIcon
+          border={false}
+          className="spinner-pink"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                320,
+                512,
+                Array [],
+                "f053",
+                "M34.52 239.03L228.87 44.69c9.37-9.37 24.57-9.37 33.94 0l22.67 22.67c9.36 9.36 9.37 24.52.04 33.9L131.49 256l154.02 154.75c9.34 9.38 9.32 24.54-.04 33.9l-22.67 22.67c-9.37 9.37-24.57 9.37-33.94 0L34.52 272.97c-9.37-9.37-9.37-24.57 0-33.94z",
+              ],
+              "iconName": "chevron-left",
+              "prefix": "fas",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size="lg"
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+      </div>
+    </h5>
+  </Link>
+  <Container
+    fluid={false}
+  >
+    <div>
+      <br />
+      <h5
+        className="text-center nav-love"
+        style={
+          Object {
+            "marginTop": 10,
+          }
+        }
+      >
+        Test
+         - Results
+      </h5>
+      <div
+        className="text-center even-duller small-details-text"
+        style={
+          Object {
+            "marginTop": 5,
+          }
+        }
+      >
+        All thanks to 
+        <b
+          className="nav-love"
+        >
+          test_user
+        </b>
+         for hosting!
+      </div>
+      <br />
+      <div>
+        <div>
+          <div
+            className="even-duller text-left small-details-text"
+          >
+            <b>
+              Question Summary
+            </b>
+          </div>
+          <Bootstrap(Table)
+            className="table-sm leaderboard"
+            style={
+              Object {
+                "marginTop": 10,
+              }
+            }
+          >
+            <thead>
+              <tr
+                className="small"
+              >
+                <th
+                  className="text-left"
+                >
+                  <span
+                    className="even-duller small"
+                  >
+                    Question
+                  </span>
+                </th>
+                <th
+                  className="text-left small"
+                >
+                  <span
+                    className="even-duller"
+                  >
+                    Final Odds
+                  </span>
+                </th>
+                <th
+                  className="nav-color text-left small"
+                >
+                  <span
+                    className="even-duller"
+                  >
+                    Graded
+                  </span>
+                </th>
+                <th
+                  className="nav-color text-left small"
+                >
+                  <span
+                    className="even-duller"
+                  >
+                    % Picks on Yes
+                  </span>
+                </th>
+                <th
+                  className="nav-color text-left small"
+                >
+                  <span
+                    className="even-duller"
+                  >
+                    % Wagered on Yes
+                  </span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  No Props added yet
+                </td>
+              </tr>
+            </tbody>
+          </Bootstrap(Table)>
+          <Alert
+            alertKey="discord-contest1"
+            className="alert-custom-blue"
+          >
+            <span
+              className="small-details-text buy-icon"
+            >
+              See an incorrectly graded question?
+               
+              <a
+                href="https://discord.gg/VC7bzvdYGD"
+              >
+                <u
+                  className="buy-icon"
+                >
+                  Join our Discord
+                </u>
+              </a>
+               
+              and let one of the mods know.
+            </span>
+          </Alert>
+          <br />
+          <div
+            className="even-duller text-left small-details-text"
+          >
+            <b>
+              Player Stats
+            </b>
+          </div>
+           
+        </div>
+        <Bootstrap(Table)
+          className="table-sm leaderboard"
+          style={
+            Object {
+              "marginTop": 10,
+            }
+          }
+        >
+          <thead>
+            <tr
+              className="small even-duller"
+            >
+              <th
+                className="even-duller"
+              >
+                <FontAwesomeIcon
+                  border={false}
+                  className="even-duller"
+                  fixedWidth={false}
+                  flip={null}
+                  icon={
+                    Object {
+                      "icon": Array [
+                        448,
+                        512,
+                        Array [],
+                        "f007",
+                        "M224 256c70.7 0 128-57.3 128-128S294.7 0 224 0 96 57.3 96 128s57.3 128 128 128zm89.6 32h-16.7c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16h-16.7C60.2 288 0 348.2 0 422.4V464c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48v-41.6c0-74.2-60.2-134.4-134.4-134.4z",
+                      ],
+                      "iconName": "user",
+                      "prefix": "fas",
+                    }
+                  }
+                  inverse={false}
+                  listItem={false}
+                  mask={null}
+                  pull={null}
+                  pulse={false}
+                  rotation={null}
+                  size={null}
+                  spin={false}
+                  swapOpacity={false}
+                  symbol={false}
+                  title=""
+                  transform={null}
+                />
+              </th>
+              <th
+                className="text-center"
+              >
+                 
+                <FontAwesomeIcon
+                  border={false}
+                  className="even-duller"
+                  fixedWidth={false}
+                  flip={null}
+                  icon={
+                    Object {
+                      "icon": Array [
+                        512,
+                        512,
+                        Array [],
+                        "f11e",
+                        "M243.2 189.9V258c26.1 5.9 49.3 15.6 73.6 22.3v-68.2c-26-5.8-49.4-15.5-73.6-22.2zm223.3-123c-34.3 15.9-76.5 31.9-117 31.9C296 98.8 251.7 64 184.3 64c-25 0-47.3 4.4-68 12 2.8-7.3 4.1-15.2 3.6-23.6C118.1 24 94.8 1.2 66.3 0 34.3-1.3 8 24.3 8 56c0 19 9.5 35.8 24 45.9V488c0 13.3 10.7 24 24 24h16c13.3 0 24-10.7 24-24v-94.4c28.3-12.1 63.6-22.1 114.4-22.1 53.6 0 97.8 34.8 165.2 34.8 48.2 0 86.7-16.3 122.5-40.9 8.7-6 13.8-15.8 13.8-26.4V95.9c.1-23.3-24.2-38.8-45.4-29zM169.6 325.5c-25.8 2.7-50 8.2-73.6 16.6v-70.5c26.2-9.3 47.5-15 73.6-17.4zM464 191c-23.6 9.8-46.3 19.5-73.6 23.9V286c24.8-3.4 51.4-11.8 73.6-26v70.5c-25.1 16.1-48.5 24.7-73.6 27.1V286c-27 3.7-47.9 1.5-73.6-5.6v67.4c-23.9-7.4-47.3-16.7-73.6-21.3V258c-19.7-4.4-40.8-6.8-73.6-3.8v-70c-22.4 3.1-44.6 10.2-73.6 20.9v-70.5c33.2-12.2 50.1-19.8 73.6-22v71.6c27-3.7 48.4-1.3 73.6 5.7v-67.4c23.7 7.4 47.2 16.7 73.6 21.3v68.4c23.7 5.3 47.6 6.9 73.6 2.7V143c27-4.8 52.3-13.6 73.6-22.5z",
+                      ],
+                      "iconName": "flag-checkered",
+                      "prefix": "fas",
+                    }
+                  }
+                  inverse={false}
+                  listItem={false}
+                  mask={null}
+                  pull={null}
+                  pulse={false}
+                  rotation={null}
+                  size={null}
+                  spin={false}
+                  swapOpacity={false}
+                  symbol={false}
+                  title=""
+                  transform={null}
+                />
+              </th>
+            </tr>
+          </thead>
+          <tbody />
+        </Bootstrap(Table)>
+        <div
+          className="text-center small"
+        />
+      </div>
+    </div>
+  </Container>
+</Fragment>
+`;

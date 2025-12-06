@@ -1,0 +1,22 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TypeaheadFieldWithFeedback matches snapshot 1`] = `
+<GenericFieldWithFeedback
+  input={Object {}}
+  meta={Object {}}
+  name="foobar"
+  options={
+    Array [
+      Object {
+        "display": "Foo",
+        "value": "foo",
+      },
+      Object {
+        "display": "Bar",
+        "value": "bar",
+      },
+    ]
+  }
+  renderInput={[Function]}
+/>
+`;

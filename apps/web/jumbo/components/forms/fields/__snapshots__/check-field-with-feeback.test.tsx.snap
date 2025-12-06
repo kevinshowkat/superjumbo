@@ -1,0 +1,69 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CheckFieldWithFeedback matches snapshot 1`] = `
+<Component
+  input={Object {}}
+  meta={Object {}}
+  name="foobar"
+>
+  <GenericFieldWithFeedback
+    hideLabel={true}
+    input={Object {}}
+    meta={Object {}}
+    name="foobar"
+    renderInput={[Function]}
+  >
+    <FormGroup>
+      <div
+        className="form-group"
+      >
+        <FormCheck
+          disabled={false}
+          inline={true}
+          isInvalid={false}
+          isValid={false}
+          label="Foobar"
+          title=""
+          type="checkbox"
+        >
+          <div
+            className="form-check form-check-inline"
+          >
+            <FormCheckInput
+              as="input"
+              disabled={false}
+              isInvalid={false}
+              isStatic={false}
+              isValid={false}
+              type="checkbox"
+            >
+              <input
+                className="form-check-input"
+                disabled={false}
+                type="checkbox"
+              />
+            </FormCheckInput>
+            <FormCheckLabel
+              title=""
+            >
+              <label
+                className="form-check-label"
+                title=""
+              >
+                Foobar
+              </label>
+            </FormCheckLabel>
+          </div>
+        </FormCheck>
+        <FormText
+          className="text-danger"
+        >
+          <small
+            className="text-danger form-text"
+          />
+        </FormText>
+      </div>
+    </FormGroup>
+  </GenericFieldWithFeedback>
+</Component>
+`;

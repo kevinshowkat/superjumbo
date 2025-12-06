@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`JumboUnavailableRoute matches snapshot 1`] = `
+<div>
+  <Container
+    fluid={false}
+  >
+    <span
+      className="text-danger"
+    >
+      Sorry! Wager Town is not available right now.
+    </span>
+  </Container>
+</div>
+`;

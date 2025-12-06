@@ -1,0 +1,34 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GenericFieldWithFeedback rendering a simple field matches snapshot 1`] = `
+<GenericFieldWithFeedback
+  input={Object {}}
+  meta={Object {}}
+  name="foobar"
+  renderInput={[Function]}
+>
+  <FormGroup>
+    <div
+      className="form-group"
+    >
+      <FormLabel
+        column={false}
+        srOnly={false}
+      >
+        <label
+          className="form-label"
+        >
+          Foobar
+        </label>
+      </FormLabel>
+      <FormText
+        className="text-danger"
+      >
+        <small
+          className="text-danger form-text"
+        />
+      </FormText>
+    </div>
+  </FormGroup>
+</GenericFieldWithFeedback>
+`;

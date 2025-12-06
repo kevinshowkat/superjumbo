@@ -1,0 +1,427 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameRoute matches snapshot 1`] = `
+<Fragment>
+  <GameLobby
+    game={
+      Object {
+        "end_time": "2019-12-31T00:00:00Z",
+        "game_scores": Array [],
+        "game_type": "wis",
+        "id": 1,
+        "is_scored": false,
+        "name": "Test",
+        "prop_creators": Array [],
+        "props": Array [
+          Object {
+            "evaluation_details": "",
+            "id": 1,
+            "multiplier": 0,
+            "prompt": "Prompt",
+            "result": null,
+            "user": Object {
+              "id": 1,
+              "profile": Object {
+                "group": Object {
+                  "id": 1,
+                  "name": "Test group",
+                },
+                "is_admin": false,
+                "is_baller": false,
+                "is_subscriber": false,
+                "paypal_username": null,
+                "referred_by": null,
+              },
+              "username": "test_user",
+            },
+          },
+        ],
+        "theme": "Sports",
+        "user": Object {
+          "id": 1,
+          "profile": Object {
+            "group": Object {
+              "id": 1,
+              "name": "Test group",
+            },
+            "is_admin": false,
+            "is_baller": false,
+            "is_subscriber": false,
+            "paypal_username": null,
+            "referred_by": null,
+          },
+          "username": "test_user",
+        },
+      }
+    }
+    stats={Map {}}
+    user={
+      Object {
+        "id": 1,
+        "profile": Object {
+          "group": Object {
+            "id": 1,
+            "name": "Test group",
+          },
+          "is_admin": false,
+          "is_baller": false,
+          "is_subscriber": false,
+          "paypal_username": null,
+          "referred_by": null,
+        },
+        "username": "test_user",
+      }
+    }
+    userStats={Map {}}
+    username="test_user"
+  />
+  <div>
+    <Container
+      fluid={false}
+      style={
+        Object {
+          "marginTop": 10,
+        }
+      }
+    >
+      <div
+        className="nav-love"
+      >
+        Test
+      </div>
+      <div
+        className="nav-color-dull small-details-text text-left"
+        style={
+          Object {
+            "marginTop": 2,
+          }
+        }
+      >
+        You are the Host of this game
+      </div>
+      <br />
+      <hr />
+      <div
+        className="text-center"
+        style={
+          Object {
+            "marginTop": 10,
+          }
+        }
+      >
+        <h5
+          className="play-header"
+        >
+          <Link
+            to="/game/1/edit"
+          >
+            <span
+              className="spinner-pink"
+            >
+              <FontAwesomeIcon
+                border={false}
+                className=""
+                fixedWidth={false}
+                flip={null}
+                icon={
+                  Object {
+                    "icon": Array [
+                      512,
+                      512,
+                      Array [],
+                      "f0ad",
+                      "M507.42 114.49c-2.34-9.47-9.66-16.98-19.06-19.61-9.47-2.61-19.65 0-26.65 6.98l-63.87 63.87-44.25-7.36-7.38-44.24 63.87-63.87c6.94-6.92 9.62-17.09 7-26.54-2.62-9.47-10.19-16.83-19.75-19.2C345.6-8.31 291.95 6.54 254.14 44.3c-37.84 37.87-52.21 92.52-38.62 144.7L22.19 382.29c-29.59 29.63-29.59 77.83 0 107.45C36.54 504.09 55.63 512 75.94 512s39.37-7.91 53.71-22.26l193.14-193.11c52.03 13.73 106.8-.72 144.89-38.82 37.81-37.81 52.68-91.39 39.74-143.32zm-62.36 120.7c-31.87 31.81-78.43 42.63-121.77 28.23l-9.38-3.14-206.88 206.84c-16.62 16.62-45.59 16.62-62.21 0-17.12-17.14-17.12-45.06 0-62.21l207.01-206.98-3.09-9.34c-14.31-43.45-3.56-90.06 28.03-121.67C299.48 44.2 329.44 32 360.56 32c6.87 0 13.81.59 20.72 1.81l-69.31 69.35 13.81 83.02L408.84 200l69.3-69.35c6.72 38.25-5.34 76.79-33.08 104.54zM80 416c-8.84 0-16 7.16-16 16s7.16 16 16 16 16-7.16 16-16-7.16-16-16-16z",
+                    ],
+                    "iconName": "wrench",
+                    "prefix": "fal",
+                  }
+                }
+                inverse={false}
+                listItem={false}
+                mask={null}
+                pull={null}
+                pulse={false}
+                rotation={null}
+                size={null}
+                spin={false}
+                swapOpacity={false}
+                symbol={false}
+                title=""
+                transform={null}
+              />
+                Modify
+            </span>
+          </Link>
+          <Link
+            to="/game/1/grade"
+          >
+            <span
+              className="spinner-pink"
+            >
+              <FontAwesomeIcon
+                border={false}
+                className=""
+                fixedWidth={false}
+                flip={null}
+                icon={
+                  Object {
+                    "icon": Array [
+                      512,
+                      512,
+                      Array [],
+                      "f0e3",
+                      "M500.892 186.561l-20.633-20.643c-12.912-12.912-32.416-14.337-46.732-5.448L351.53 78.474c8.888-14.315 7.465-33.82-5.448-46.731L325.44 11.108c-14.808-14.808-38.781-14.813-53.592 0L158.315 124.633c-14.774 14.775-14.774 38.815 0 53.591l20.643 20.644c12.659 12.657 32.118 14.473 46.725 5.439l29.692 29.692-58.803 58.803-8.082-8.082c-16.933-16.934-44.484-16.932-61.417 0L12.699 399.073c-16.932 16.933-16.932 44.484 0 61.417l38.81 38.811c16.931 16.932 44.482 16.933 61.417 0L227.28 384.927c16.932-16.933 16.932-44.484 0-61.417l-8.081-8.081 58.803-58.803 29.692 29.692c-9.031 14.607-7.218 34.067 5.44 46.725l20.643 20.643c14.776 14.776 38.815 14.776 53.591 0l113.525-113.533c14.808-14.809 14.811-38.781-.001-53.592zM204.653 362.3L90.3 476.652c-4.456 4.458-11.707 4.457-16.163 0v.001l-38.79-38.79c-4.456-4.456-4.456-11.707 0-16.163L149.7 307.348c4.456-4.457 11.706-4.458 16.162-.001l38.79 38.79c4.456 4.456 4.456 11.707.001 16.163zm273.62-144.776L364.74 331.058a5.896 5.896 0 0 1-8.337 0l-20.643-20.643a5.902 5.902 0 0 1-.001-8.336l16.478-16.474-125.842-125.841-16.474 16.475a5.902 5.902 0 0 1-8.336.001l-20.643-20.643a5.903 5.903 0 0 1 0-8.337L294.476 33.727a5.896 5.896 0 0 1 8.337 0l20.643 20.644a5.893 5.893 0 0 1-.001 8.336l-16.472 16.475L432.82 205.019l16.477-16.473a5.893 5.893 0 0 1 8.335 0l20.643 20.643v.001a5.893 5.893 0 0 1-.002 8.334z",
+                    ],
+                    "iconName": "gavel",
+                    "prefix": "fal",
+                  }
+                }
+                inverse={false}
+                listItem={false}
+                mask={null}
+                pull={null}
+                pulse={false}
+                rotation={null}
+                size={null}
+                spin={false}
+                swapOpacity={false}
+                symbol={false}
+                title=""
+                transform={null}
+              />
+                Grade
+            </span>
+          </Link>
+        </h5>
+      </div>
+      <hr />
+      <br />
+      <b
+        className="nav-color-dull small-details-text"
+      >
+        Audience Stats
+      </b>
+      <hr />
+      <div
+        className="leaderboard-header small-details-text"
+        style={
+          Object {
+            "marginTop": 10,
+          }
+        }
+      >
+        <div
+          className="even-duller small-details-text"
+        >
+          <b
+            className="nav-color"
+          >
+            0
+          </b>
+            Question(s)
+        </div>
+        <div
+          className="even-duller small-details-text"
+        >
+          <b
+            className="nav-color"
+          >
+            0
+            ¢
+          </b>
+            Wagered
+        </div>
+        <div
+          className="even-duller small-details-text"
+        >
+          <b
+            className="nav-color"
+          >
+            0
+          </b>
+             Wagers
+        </div>
+      </div>
+      <hr />
+      <br />
+    </Container>
+  </div>
+  <Container
+    fluid={false}
+  >
+    <div>
+      <b
+        className="nav-color-dull small-details-text"
+      >
+        Questions added
+      </b>
+      <Bootstrap(Table)
+        className="table-sm leaderboard"
+        style={
+          Object {
+            "marginTop": 10,
+          }
+        }
+      >
+        <thead>
+          <tr>
+            <td
+              className="even-duller small"
+            >
+              <span
+                className="even-duller"
+              >
+                Question
+              </span>
+            </td>
+            <td
+              className="even-duller small"
+            >
+              <span
+                className="even-duller"
+              >
+                Odds
+              </span>
+            </td>
+            <td
+              className="text-left small even-duller"
+            >
+              <span
+                className="even-duller"
+              >
+                Your Pick
+              </span>
+            </td>
+            <td
+              className="text-left small even-duller"
+            >
+              <span
+                className="even-duller"
+              >
+                Wager
+              </span>
+            </td>
+            <td
+              className="text-left small even-duller"
+            >
+              <span
+                className="even-duller"
+              >
+                Proj Win
+              </span>
+            </td>
+          </tr>
+        </thead>
+        <tbody>
+          <WagersByPropRow
+            key="0"
+            prop={
+              Object {
+                "evaluation_details": "",
+                "id": 1,
+                "multiplier": 0,
+                "prompt": "Prompt",
+                "result": null,
+                "user": Object {
+                  "id": 1,
+                  "profile": Object {
+                    "group": Object {
+                      "id": 1,
+                      "name": "Test group",
+                    },
+                    "is_admin": false,
+                    "is_baller": false,
+                    "is_subscriber": false,
+                    "paypal_username": null,
+                    "referred_by": null,
+                  },
+                  "username": "test_user",
+                },
+              }
+            }
+            userIds={
+              Array [
+                1,
+              ]
+            }
+            wagers={
+              Object {
+                "1": Object {
+                  "amount": 20,
+                  "id": 1,
+                  "prediction": true,
+                  "prop": 1,
+                  "user": 1,
+                },
+              }
+            }
+          />
+        </tbody>
+      </Bootstrap(Table)>
+    </div>
+  </Container>
+  <br />
+  <span
+    className="play-header"
+    style={
+      Object {
+        "marginBottom": 10,
+        "marginTop": 20,
+      }
+    }
+  >
+    <div>
+      <Link
+        to="/"
+      >
+        <div
+          className="td-promo jeopardy"
+          style={
+            Object {
+              "padding": 6,
+              "paddingTop": 8,
+            }
+          }
+        >
+          <FontAwesomeIcon
+            border={false}
+            className=""
+            fixedWidth={false}
+            flip={null}
+            icon={
+              Object {
+                "icon": Array [
+                  320,
+                  512,
+                  Array [],
+                  "f053",
+                  "M34.52 239.03L228.87 44.69c9.37-9.37 24.57-9.37 33.94 0l22.67 22.67c9.36 9.36 9.37 24.52.04 33.9L131.49 256l154.02 154.75c9.34 9.38 9.32 24.54-.04 33.9l-22.67 22.67c-9.37 9.37-24.57 9.37-33.94 0L34.52 272.97c-9.37-9.37-9.37-24.57 0-33.94z",
+                ],
+                "iconName": "chevron-left",
+                "prefix": "fas",
+              }
+            }
+            inverse={false}
+            listItem={false}
+            mask={null}
+            pull={null}
+            pulse={false}
+            rotation={null}
+            size="sm"
+            spin={false}
+            swapOpacity={false}
+            symbol={false}
+            title=""
+            transform={null}
+          />
+            all games
+        </div>
+      </Link>
+    </div>
+    <div>
+       
+    </div>
+  </span>
+  <br />
+</Fragment>
+`;

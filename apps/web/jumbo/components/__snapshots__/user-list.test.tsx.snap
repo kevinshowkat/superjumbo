@@ -1,0 +1,76 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`UserList matches snapshot without controls 1`] = `
+<Fragment>
+  <ListGroup
+    variant={null}
+  >
+    <ListGroupItem
+      active={false}
+      disabled={false}
+      key="0"
+      variant={null}
+    >
+      test_user
+        
+    </ListGroupItem>
+  </ListGroup>
+</Fragment>
+`;
+
+exports[`UserList with controls with addUser 1`] = `
+<Fragment>
+  <ListGroup
+    variant={null}
+  >
+    <ListGroupItem
+      active={false}
+      disabled={false}
+      key="0"
+      variant={null}
+    >
+      test_user
+        
+    </ListGroupItem>
+  </ListGroup>
+  <GenericForm
+    fields={
+      Array [
+        Object {
+          "name": "username",
+        },
+      ]
+    }
+    onSubmit={[Function]}
+    submitLabel="Add to Your Team"
+  />
+</Fragment>
+`;
+
+exports[`UserList with controls with removeUser 1`] = `
+<Fragment>
+  <ListGroup
+    variant={null}
+  >
+    <ListGroupItem
+      active={false}
+      disabled={false}
+      key="0"
+      variant={null}
+    >
+      test_user
+        
+      <Button
+        active={false}
+        className="button"
+        disabled={false}
+        onClick={[Function]}
+        type="button"
+        variant="primary"
+      >
+        ❌ Remove
+      </Button>
+    </ListGroupItem>
+  </ListGroup>
+</Fragment>
+`;

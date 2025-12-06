@@ -1,0 +1,97 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GroupsRoute matches snapshot 1`] = `
+<Container
+  fluid={false}
+>
+  <br />
+  <Container
+    className="play-header"
+    fluid={false}
+  >
+    <withRouter(LinkContainer)
+      to="/create-team"
+    >
+      <Button
+        active={false}
+        className="w-100 bet-button"
+        disabled={false}
+        type="button"
+        variant="primary"
+      >
+        Create Your Team
+      </Button>
+    </withRouter(LinkContainer)>
+  </Container>
+  <br />
+  <h4>
+    👥 All Teams
+  </h4>
+  <Component
+    groups={
+      Array [
+        Object {
+          "alpha": "",
+          "id": 1,
+          "latitude": 0,
+          "longitude": 0,
+          "name": "Test group",
+          "private": false,
+          "rewards": "",
+          "scoring": "",
+          "thumbnail": "",
+          "users": Array [],
+        },
+      ]
+    }
+  />
+</Container>
+`;
+
+exports[`GroupsRoute shows nearby teams 1`] = `
+<Container
+  fluid={false}
+>
+  <br />
+  <Container
+    className="play-header"
+    fluid={false}
+  >
+    <withRouter(LinkContainer)
+      to="/create-team"
+    >
+      <Button
+        active={false}
+        className="w-100 bet-button"
+        disabled={false}
+        type="button"
+        variant="primary"
+      >
+        Create Your Team
+      </Button>
+    </withRouter(LinkContainer)>
+  </Container>
+  <br />
+  <h4>
+    👥 All Teams
+  </h4>
+  <Component
+    groups={
+      Array [
+        Object {
+          "alpha": "",
+          "id": 1,
+          "latitude": 0,
+          "longitude": 0,
+          "name": "Test group",
+          "private": false,
+          "rewards": "",
+          "scoring": "",
+          "thumbnail": "",
+          "users": Array [],
+        },
+      ]
+    }
+  />
+</Container>
+`;

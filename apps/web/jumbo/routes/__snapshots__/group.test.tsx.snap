@@ -1,0 +1,59 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GroupRoute matches snapshot 1`] = `
+<Fragment>
+  <Container
+    fluid={false}
+  >
+    <h4>
+      Test group
+    </h4>
+    <ButtonGroup
+      role="group"
+      toggle={false}
+      vertical={false}
+    >
+      <Button
+        active={false}
+        className="bet-button"
+        disabled={false}
+        onClick={[Function]}
+        type="button"
+        variant="primary"
+      >
+        Join Team
+      </Button>
+    </ButtonGroup>
+    <br />
+    <br />
+    <h5>
+      Team members
+    </h5>
+    <UserList
+      users={Array []}
+    />
+    <br />
+    <br />
+    <h5>
+      Team rules
+    </h5>
+    <GroupDetails
+      group={
+        Object {
+          "alpha": "",
+          "id": 1,
+          "latitude": 0,
+          "longitude": 0,
+          "name": "Test group",
+          "private": false,
+          "rewards": "",
+          "scoring": "",
+          "thumbnail": "",
+          "users": Array [],
+        }
+      }
+    />
+    <br />
+  </Container>
+</Fragment>
+`;

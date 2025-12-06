@@ -1,0 +1,76 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HomeRoute matches snapshot 1`] = `
+<Fragment>
+  <div>
+    <Container
+      fluid={false}
+    >
+      <div
+        className="text-center"
+        style={
+          Object {
+            "paddingTop": 15,
+          }
+        }
+      >
+        <withRouter(LinkContainer)
+          className="header-logo"
+          to="/"
+        >
+          <img
+            src="/static/images/wager-town-banner.png"
+          />
+        </withRouter(LinkContainer)>
+      </div>
+    </Container>
+    <br />
+    <Alert
+      alertKey="weekly-timerssaasa"
+      className="alert-success"
+      style={
+        Object {
+          "paddingBottom": 10,
+          "paddingTop": 10,
+        }
+      }
+    >
+      <div
+        className="text-left"
+      >
+        <div
+          className="text-center binary"
+          style={
+            Object {
+              "paddingTop": 25,
+            }
+          }
+        >
+          <h4>
+            Thanks for helping us test WT!
+          </h4>
+        </div>
+        <div
+          className="text-center lobbytext nav-love"
+          style={
+            Object {
+              "paddingBottom": 10,
+              "paddingTop": 25,
+            }
+          }
+        >
+          😈 Update coming soon 😈
+          <br />
+          <br />
+          <br />
+        </div>
+      </div>
+    </Alert>
+    <section
+      className="upcoming-games"
+    />
+    <br />
+    <hr />
+  </div>
+</Fragment>
+`;

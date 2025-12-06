@@ -1,0 +1,25 @@
+#Environment
+env
+jumbo-env/
+master37env
+
+# Python compiled files
+*.pyc
+__pycache__
+
+# Database files
+*sqlite3
+
+# Static/media files
+staticfiles
+media
+
+# Coverage
+.coverage
+htmlcov
+
+# Local development files
+.idea/
+secret/
+
+.DS_STORE

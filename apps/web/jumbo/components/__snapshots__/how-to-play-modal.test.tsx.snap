@@ -1,0 +1,161 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HowToPlayModal matches snapshot 1`] = `
+<StatefulModal
+  linkText="*"
+  modalId="how-to-play"
+  storageType="permanent"
+>
+  <ModalHeader
+    className="jumbo-card-shop-header modal-center"
+    closeButton={true}
+    closeLabel="Close"
+  >
+    <ModalTitle
+      className="modal-center"
+    />
+  </ModalHeader>
+  <ModalBody>
+    <br />
+    <div
+      className="text-center"
+    >
+      <FontAwesomeIcon
+        border={false}
+        className="nav-love h2"
+        fixedWidth={false}
+        flip={null}
+        icon={
+          Object {
+            "icon": Array [
+              448,
+              512,
+              Array [],
+              "f784",
+              "M0 464c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48V192H0v272zm64-192c0-8.8 7.2-16 16-16h288c8.8 0 16 7.2 16 16v64c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16v-64zM400 64h-48V16c0-8.8-7.2-16-16-16h-32c-8.8 0-16 7.2-16 16v48H160V16c0-8.8-7.2-16-16-16h-32c-8.8 0-16 7.2-16 16v48H48C21.5 64 0 85.5 0 112v48h448v-48c0-26.5-21.5-48-48-48z",
+            ],
+            "iconName": "calendar-week",
+            "prefix": "fas",
+          }
+        }
+        inverse={false}
+        listItem={false}
+        mask={null}
+        pull={null}
+        pulse={false}
+        rotation={null}
+        size={null}
+        spin={false}
+        swapOpacity={false}
+        symbol={false}
+        title=""
+        transform={null}
+      />
+    </div>
+    <div
+      className="text-center"
+      style={
+        Object {
+          "paddingTop": 5,
+        }
+      }
+    >
+      <h2
+        className="text-center titlecenter nav-love"
+        style={
+          Object {
+            "paddingTop": 5,
+          }
+        }
+      >
+        <b>
+          Your week has started.
+          <br />
+        </b>
+      </h2>
+      <br />
+      <div
+        className="nav-color-dull small-details-text"
+      >
+        Here's how Wager Town works:
+      </div>
+    </div>
+    <br />
+    <span
+      className="text-left titlecenter"
+    >
+      <ol
+        style={
+          Object {
+            "paddingTop": 5,
+          }
+        }
+      >
+        <li
+          className="binary"
+          style={
+            Object {
+              "marginTop": 5,
+            }
+          }
+        >
+          <b>
+            Hit the 
+            <b
+              className="td-promo"
+            >
+              Cashout Goal
+            </b>
+             to win cash.
+          </b>
+          <div
+            className="nav-color-dull small"
+          >
+            Players have until the end of the week to hit the goal.
+          </div>
+        </li>
+        <li
+          className="binary"
+          style={
+            Object {
+              "marginTop": 10,
+            }
+          }
+        >
+          <b>
+            Find smart bets, avoid bad bets
+          </b>
+          <div
+            className="nav-color-dull small"
+          >
+            Incorrect bets subtract from your balance.
+          </div>
+        </li>
+        <li
+          className="binary"
+          style={
+            Object {
+              "marginTop": 10,
+            }
+          }
+        >
+          <b>
+            Look for 
+            <b
+              className="red-text"
+            >
+              hard questions
+            </b>
+          </b>
+          <div
+            className="nav-color-dull small"
+          >
+            These questions are highly contested by our players!
+          </div>
+        </li>
+      </ol>
+      <br />
+    </span>
+  </ModalBody>
+</StatefulModal>
+`;

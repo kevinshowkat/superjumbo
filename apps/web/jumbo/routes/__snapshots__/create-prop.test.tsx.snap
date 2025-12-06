@@ -1,0 +1,163 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CreatePropRoute matches snapshot 1`] = `
+<Fragment>
+  <Container
+    fluid={false}
+  >
+    <Link
+      className="quiet-link"
+      to="/game/1/play"
+    >
+      <h4
+        className="text-right text-muted"
+      >
+        <FontAwesomeIcon
+          border={false}
+          className="nav-love"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                352,
+                512,
+                Array [],
+                "f00d",
+                "M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z",
+              ],
+              "iconName": "times",
+              "prefix": "fas",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size={null}
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+      </h4>
+    </Link>
+    <h3
+      className="text-left binary"
+      style={
+        Object {
+          "marginTop": 10,
+        }
+      }
+    >
+      Add Question
+    </h3>
+    <span
+      className="even-duller lobbytext"
+    >
+      Adding to 
+      Test
+    </span>
+    <Alert
+      alertKey="propt2"
+      className="alert-custom"
+      style={
+        Object {
+          "marginTop": 20,
+        }
+      }
+    >
+      <div
+        className="nav-love"
+        style={
+          Object {
+            "marginBottom": 5,
+            "marginTop": 5,
+          }
+        }
+      >
+        Tips for writing popular questions
+      </div>
+      <span
+        className="small-host-text even-duller"
+      >
+        •  Only 
+        <b>
+          Yes/No
+        </b>
+         questions please!
+        <br />
+        •  Questions that split the crowd earn more
+        <br />
+        •  Be creative and think outside the box
+      </span>
+    </Alert>
+    <br />
+    <div
+      className="text-left"
+    >
+      <span
+        className="pulse input-lg"
+      >
+        <HardcodedPropForm
+          onSubmit={[Function]}
+        />
+      </span>
+      <div
+        className="text-center"
+      >
+        <span
+          className="even-duller text-center small-host-text"
+        >
+          <small>
+            By clicking the "Add Question" button below, 
+            <br />
+            you agree to Wager Town's 
+            <Link
+              className="even-duller"
+              to="/writer-terms"
+            >
+              Writer Terms.
+            </Link>
+             
+            <br />
+            <br />
+          </small>
+        </span>
+      </div>
+    </div>
+    <br />
+    <hr />
+    <div
+      className="even-duller small-host-text text-center small"
+      style={
+        Object {
+          "marginTop": 20,
+        }
+      }
+    >
+      <b>
+        Examples of good questions
+      </b>
+    </div>
+    <div
+      className="small-host-text even-duller text-center small"
+      style={
+        Object {
+          "marginTop": 10,
+        }
+      }
+    >
+      •  Will the Yankees beat the Cardinals?
+      <br />
+      •  Will any Mavericks player foul out?
+      <br />
+      •  Will Tua get benched before halftime?
+    </div>
+  </Container>
+  <br />
+</Fragment>
+`;

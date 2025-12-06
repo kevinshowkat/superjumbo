@@ -1,0 +1,32 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GradeGameForm matches snapshot 1`] = `
+<GenericForm
+  fields={
+    Array [
+      Object {
+        "label": "Prompt",
+        "name": "prop-1",
+        "options": Array [
+          Object {
+            "display": "-----",
+            "value": "",
+          },
+          Object {
+            "display": "Yes",
+            "value": "true",
+          },
+          Object {
+            "display": "No",
+            "value": "false",
+          },
+        ],
+        "type": "select",
+      },
+    ]
+  }
+  initialValues={Object {}}
+  onSubmit={[Function]}
+  submitLabel="Grade Game"
+/>
+`;

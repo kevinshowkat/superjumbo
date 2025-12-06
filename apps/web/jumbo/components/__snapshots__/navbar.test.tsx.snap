@@ -1,0 +1,319 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Navbar matches snapshot while logged in 1`] = `
+<Navbar
+  className="fixed-bottom nav-jumbo border-light border-top"
+  collapseOnSelect={false}
+  expand={true}
+  variant="light"
+>
+  <NavbarToggle
+    aria-controls="basic-navbar-nav"
+    label="Toggle navigation"
+  />
+  <NavbarCollapse
+    id="basic-navbar-nav"
+  >
+    <Nav
+      className="mx-auto text-center"
+      fill={false}
+      justify={false}
+    >
+      <withRouter(LinkContainer)
+        className="nav-jumbo-link"
+        to="/"
+      >
+        <NavLink
+          as={
+            Object {
+              "$$typeof": Symbol(react.forward_ref),
+              "displayName": "SafeAnchor",
+              "render": [Function],
+            }
+          }
+          disabled={false}
+        >
+          <div
+            className="text-center nav-color"
+          >
+            <FontAwesomeIcon
+              border={false}
+              className="h4 nav-color"
+              fixedWidth={false}
+              flip={null}
+              icon={
+                Object {
+                  "icon": Array [
+                    512,
+                    512,
+                    Array [],
+                    "f688",
+                    "M235.09 199.42l-45-13.5c-5.16-1.55-8.77-6.78-8.77-12.73 0-7.27 5.3-13.19 11.8-13.19h28.11c4.56 0 8.96 1.29 12.82 3.72 3.24 2.03 7.36 1.91 10.13-.73l11.75-11.21c3.53-3.37 3.33-9.21-.57-12.14-9.1-6.83-20.08-10.77-31.37-11.35V112c0-4.42-3.58-8-8-8h-16c-4.42 0-8 3.58-8 8v16.12c-23.62.63-42.67 20.55-42.67 45.07 0 19.97 12.98 37.81 31.58 43.39l45 13.5c5.16 1.55 8.77 6.78 8.77 12.73 0 7.27-5.3 13.19-11.8 13.19h-28.11c-4.56 0-8.96-1.29-12.82-3.72-3.24-2.03-7.36-1.91-10.13.73l-11.75 11.21c-3.53 3.37-3.33 9.21.57 12.14 9.1 6.83 20.08 10.77 31.37 11.35V304c0 4.42 3.58 8 8 8h16c4.42 0 8-3.58 8-8v-16.12c23.62-.63 42.67-20.54 42.67-45.07 0-19.97-12.98-37.81-31.58-43.39zm273.38 282.16l-128.99-129c-2.3-2.3-5.3-3.5-8.5-3.5h-10.3c34.3-37.1 55.3-86.6 55.3-141.09C415.98 93.1 322.88 0 207.99 0S0 93.1 0 207.99c0 114.89 93.1 207.99 207.99 207.99 54.5 0 103.99-21 141.09-55.2v10.2c0 3.2 1.3 6.2 3.5 8.5l128.99 128.99c4.7 4.7 12.3 4.7 17 0l9.9-9.9c4.71-4.69 4.71-12.29 0-16.99zm-300.48-97.6C110.7 383.98 32 305.29 32 207.99 32 110.69 110.7 32 207.99 32s175.99 78.7 175.99 175.99c0 97.3-78.69 175.99-175.99 175.99z",
+                  ],
+                  "iconName": "search-dollar",
+                  "prefix": "fal",
+                }
+              }
+              inverse={false}
+              listItem={false}
+              mask={null}
+              pull={null}
+              pulse={false}
+              rotation={null}
+              size={null}
+              spin={false}
+              swapOpacity={false}
+              symbol={false}
+              title=""
+              transform={null}
+            />
+            <br />
+            <div
+              className="navtext"
+              style={
+                Object {
+                  "paddingTop": 5,
+                }
+              }
+            >
+              Explore
+            </div>
+          </div>
+        </NavLink>
+      </withRouter(LinkContainer)>
+      <withRouter(LinkContainer)
+        className="nav-jumbo-link"
+        to="/leaderboard"
+      >
+        <NavLink
+          as={
+            Object {
+              "$$typeof": Symbol(react.forward_ref),
+              "displayName": "SafeAnchor",
+              "render": [Function],
+            }
+          }
+          disabled={false}
+        >
+          <div
+            className="text-center"
+          >
+            <div
+              className="nav-color"
+            >
+              <FontAwesomeIcon
+                border={false}
+                className="h4 nav-color"
+                fixedWidth={false}
+                flip={null}
+                icon={
+                  Object {
+                    "icon": Array [
+                      640,
+                      512,
+                      Array [],
+                      "f6a5",
+                      "M564 288h-40c-15.18 0-29.27 4.83-41.15 12.93 9.38 6.37 17.93 13.87 25.45 22.37 4.89-2.05 10.15-3.3 15.7-3.3h40c24.25 0 44 21.53 44 48 0 8.84 7.16 16 16 16s16-7.16 16-16c0-44.11-34.09-80-76-80zm-20-32c44.18 0 80-35.82 80-80s-35.82-80-80-80-80 35.82-80 80 35.82 80 80 80zm0-128c26.47 0 48 21.53 48 48s-21.53 48-48 48-48-21.53-48-48 21.53-48 48-48zM400.15 308.02c-11.88 0-23.87 1.73-35.49 5.26-14.16 4.3-29.1 6.72-44.66 6.72s-30.5-2.42-44.66-6.71a122.209 122.209 0 0 0-35.49-5.26c-36.29 0-71.58 16.18-92.28 46.93C135.21 373.3 128 395.41 128 419.2V432c0 26.51 21.49 48 48 48h288c26.51 0 48-21.49 48-48v-12.8c0-23.79-7.21-45.9-19.57-64.25-20.7-30.75-56-46.93-92.28-46.93zM480 432c0 8.82-7.18 16-16 16H176c-8.82 0-16-7.18-16-16v-12.8c0-16.63 4.88-32.67 14.11-46.38 13.83-20.54 38.4-32.8 65.74-32.8 8.9 0 17.71 1.31 26.19 3.88 17.69 5.37 35.84 8.1 53.96 8.1s36.27-2.72 53.96-8.1a89.887 89.887 0 0 1 26.19-3.88c27.34 0 51.91 12.26 65.74 32.8 9.23 13.71 14.11 29.75 14.11 46.38V432zM96 256c44.18 0 80-35.82 80-80s-35.82-80-80-80-80 35.82-80 80 35.82 80 80 80zm0-128c26.47 0 48 21.53 48 48s-21.53 48-48 48-48-21.53-48-48 21.53-48 48-48zm61.15 172.93C145.27 292.83 131.18 288 116 288H76c-41.91 0-76 35.89-76 80 0 8.84 7.16 16 16 16s16-7.16 16-16c0-26.47 19.75-48 44-48h40c5.55 0 10.81 1.25 15.7 3.3 7.52-8.5 16.07-16 25.45-22.37zM320 288c61.86 0 112-50.14 112-112V32l-56 28-56-28-56 28-56-28v144c0 61.86 50.14 112 112 112zM240 83.78l24 12 56-28 56 28 24-12V128H240V83.78zm0 76.22h160v16c0 44.11-35.89 80-80 80s-80-35.89-80-80v-16z",
+                    ],
+                    "iconName": "users-crown",
+                    "prefix": "fal",
+                  }
+                }
+                inverse={false}
+                listItem={false}
+                mask={null}
+                pull={null}
+                pulse={false}
+                rotation={null}
+                size={null}
+                spin={false}
+                swapOpacity={false}
+                symbol={false}
+                title=""
+                transform={null}
+              />
+              <br />
+              <div
+                className="navtext nav-color"
+                style={
+                  Object {
+                    "paddingTop": 5,
+                  }
+                }
+              >
+                Standings
+              </div>
+            </div>
+          </div>
+        </NavLink>
+      </withRouter(LinkContainer)>
+      <withRouter(LinkContainer)
+        className="nav-jumbo-link"
+        to="/throne-room"
+      >
+        <NavLink
+          as={
+            Object {
+              "$$typeof": Symbol(react.forward_ref),
+              "displayName": "SafeAnchor",
+              "render": [Function],
+            }
+          }
+          disabled={false}
+        >
+          <div
+            className="text-center"
+          >
+            <div
+              className="nav-color"
+            >
+              <FontAwesomeIcon
+                border={false}
+                className="h4 nav-color"
+                fixedWidth={false}
+                flip={null}
+                icon={
+                  Object {
+                    "icon": Array [
+                      576,
+                      512,
+                      Array [],
+                      "f4d3",
+                      "M432 256c-8.8 0-16 7.2-16 16s7.2 16 16 16 16-7.2 16-16-7.2-16-16-16zm128-32h-29.5c-11.1-25.3-28.7-46.9-50.5-63.4V96h-16c-30.3 0-57.8 10.1-80.9 26.2.4-3.4.9-6.7.9-10.2C384 50.1 333.9 0 272 0S160 50.1 160 112c0 9.7 1.6 18.9 4 27.9C115 159.7 78 203 67.2 256H56c-14.8 0-26.5-13.5-23.5-28.8C34.7 215.8 45.4 208 57 208h1c3.3 0 6-2.7 6-6v-20c0-3.3-2.7-6-6-6-28.5 0-53.9 20.4-57.5 48.6C-3.9 258.8 22.7 288 56 288h8c0 52.2 25.4 98.1 64 127.3V496c0 8.8 7.2 16 16 16h112c8.8 0 16-7.2 16-16v-48h64v48c0 8.8 7.2 16 16 16h112c8.8 0 16-7.2 16-16v-80.9c11.7-9 22.4-19.3 31.3-31.1H560c8.8 0 16-7.2 16-16V240c0-8.8-7.2-16-16-16zM272 32c44.2 0 80 35.8 80 80 0 5.5-.6 10.8-1.6 16H224c-10.1 0-19.9 1.2-29.5 3-1.6-6.1-2.5-12.4-2.5-19 0-44.2 35.8-80 80-80zm272 320h-48.7c-17 22.4-17 24.1-47.3 47.3V480h-80v-64H240v64h-80v-80.7c-64.9-49-64-93.5-64-111.3 0-70.6 57.4-128 128-128h161.7c16.9-13.5 33.2-26.5 62.3-30.8v47.3c39.7 30.1 44 39.3 61.6 79.5H544v96z",
+                    ],
+                    "iconName": "piggy-bank",
+                    "prefix": "fal",
+                  }
+                }
+                inverse={false}
+                listItem={false}
+                mask={null}
+                pull={null}
+                pulse={false}
+                rotation={null}
+                size={null}
+                spin={false}
+                swapOpacity={false}
+                symbol={false}
+                title=""
+                transform={null}
+              />
+              <br />
+              <div
+                className="navtext nav-color"
+                style={
+                  Object {
+                    "paddingTop": 5,
+                  }
+                }
+              >
+                Earnings
+              </div>
+            </div>
+          </div>
+        </NavLink>
+      </withRouter(LinkContainer)>
+    </Nav>
+  </NavbarCollapse>
+</Navbar>
+`;
+
+exports[`Navbar matches snapshot while logged out 1`] = `
+<Navbar
+  className="fixed-bottom nav-jumbo border-light border-top"
+  collapseOnSelect={false}
+  expand={true}
+  variant="light"
+>
+  <NavbarToggle
+    aria-controls="basic-navbar-nav"
+    label="Toggle navigation"
+  />
+  <NavbarCollapse
+    id="basic-navbar-nav"
+  >
+    <Nav
+      className="mx-auto text-center"
+      fill={false}
+      justify={false}
+    >
+      <div
+        className="text-left"
+      >
+         
+        <h3
+          className="binary text-left"
+          style={
+            Object {
+              "paddingBottom": 5,
+              "paddingLeft": 10,
+              "paddingTop": 5,
+            }
+          }
+        >
+          Make your picks, win cash. Always free.
+        </h3>
+        <div
+          className="even-duller small-details-text text-left"
+          style={
+            Object {
+              "paddingBottom": 20,
+              "paddingLeft": 10,
+            }
+          }
+        >
+          Wager Town is a free betting app for sports fans  
+        </div>
+        <withRouter(LinkContainer)
+          className="nav-jumbo-link33"
+          style={
+            Object {
+              "paddingBottom": 20,
+            }
+          }
+          to="/login?redirect=/"
+        >
+          <ButtonGroup
+            className="w-100 text-center"
+            role="group"
+            style={
+              Object {
+                "paddingBottom": 25,
+                "paddingTop": 25,
+              }
+            }
+            toggle={false}
+            vertical={false}
+          >
+            <Button
+              active={false}
+              className="logout-button text-center jeopardy"
+              disabled={false}
+              type="button"
+              variant="primary"
+            >
+              <span
+                className="even-duller"
+              >
+                <b>
+                  log in
+                </b>
+              </span>
+            </Button>
+               
+            <Button
+              active={false}
+              className="register-button2 text-center jeopardy"
+              disabled={false}
+              type="button"
+              variant="primary"
+            >
+                 sign up free   
+            </Button>
+          </ButtonGroup>
+        </withRouter(LinkContainer)>
+      </div>
+    </Nav>
+  </NavbarCollapse>
+</Navbar>
+`;

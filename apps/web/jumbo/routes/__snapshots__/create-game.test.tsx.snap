@@ -1,0 +1,118 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CreateGameRoute matches snapshot 1`] = `
+<div>
+  <ScrollToTop />
+  <Container
+    fluid={false}
+  >
+    <div>
+      <Link
+        className="quiet-link"
+        to="/"
+      >
+        <h3
+          className="text-right text-muted"
+        >
+          <FontAwesomeIcon
+            border={false}
+            className="even-duller"
+            fixedWidth={false}
+            flip={null}
+            icon={
+              Object {
+                "icon": Array [
+                  352,
+                  512,
+                  Array [],
+                  "f00d",
+                  "M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z",
+                ],
+                "iconName": "times",
+                "prefix": "fas",
+              }
+            }
+            inverse={false}
+            listItem={false}
+            mask={null}
+            pull={null}
+            pulse={false}
+            rotation={null}
+            size={null}
+            spin={false}
+            swapOpacity={false}
+            symbol={false}
+            title=""
+            transform={null}
+          />
+        </h3>
+      </Link>
+      <h2
+        className="text-left"
+      >
+        <b>
+          Host a Game
+        </b>
+      </h2>
+    </div>
+    <Alert
+      alertKey="propt2"
+      className="alert-custom"
+      style={
+        Object {
+          "marginBottom": 10,
+          "marginTop": 20,
+        }
+      }
+    >
+      <div
+        className="nav-love small"
+        style={
+          Object {
+            "marginBottom": 5,
+            "marginTop": 5,
+          }
+        }
+      >
+        <b>
+          Tips for hosting popular games
+        </b>
+      </div>
+      <span
+        className="small-host-text even-duller"
+      >
+        •  Host for live events you plan on watching
+        <br />
+        •  Grade your game soon after the event is over
+        <br />
+        •  Be creative and try to stump the audience!
+      </span>
+    </Alert>
+    <br />
+    <div
+      className="text-left"
+    >
+      <GameForm
+        allowCode={false}
+        allowPrize={false}
+        onSubmit={[Function]}
+      />
+    </div>
+    <br />
+    <h6
+      className="text-center small even-duller"
+    >
+      Next: Add Questions
+      <br />
+      <br />
+      <span
+        className="even-duller"
+      >
+        1 of 4
+      </span>
+    </h6>
+    <br />
+  </Container>
+  <br />
+</div>
+`;

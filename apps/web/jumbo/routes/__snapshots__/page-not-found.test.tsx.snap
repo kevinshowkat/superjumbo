@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PageNotFoundRoute matches snapshot 1`] = `
+<Container
+  fluid={false}
+>
+  <HelmetWrapper
+    defer={true}
+    encodeSpecialCharacters={true}
+  >
+    <title>
+      Jumbo - Not Found
+    </title>
+  </HelmetWrapper>
+  <p>
+    Sorry we couldn't find the page you're looking for.
+  </p>
+</Container>
+`;

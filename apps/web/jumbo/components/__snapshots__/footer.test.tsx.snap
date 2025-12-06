@@ -1,0 +1,49 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Footer matches snapshot 1`] = `
+<footer
+  className="bg-secondary jumbo-footer"
+>
+  <Container
+    className="text-center"
+    fluid={false}
+  >
+    <span
+      className="p-2"
+    >
+      <Link
+        to="/rules"
+      >
+        Rules
+      </Link>
+    </span>
+    <span
+      className="p-2"
+    >
+      <Link
+        to="/tos"
+      >
+        Terms
+      </Link>
+    </span>
+    <span
+      className="p-2"
+    >
+      <Link
+        to="/privacy"
+      >
+        Privacy
+      </Link>
+    </span>
+    <span
+      className="p-2"
+    >
+      <a
+        href="/about"
+      >
+        About
+      </a>
+    </span>
+  </Container>
+</footer>
+`;

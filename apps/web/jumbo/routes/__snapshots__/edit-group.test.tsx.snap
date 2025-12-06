@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`EditGroupRoute matches snapshot 1`] = `
+<GroupForm
+  group={
+    Object {
+      "alpha": "",
+      "id": 1,
+      "latitude": 0,
+      "longitude": 0,
+      "name": "Test group",
+      "private": false,
+      "rewards": "",
+      "scoring": "",
+      "thumbnail": "",
+      "users": Array [],
+    }
+  }
+  onSubmit={[Function]}
+/>
+`;

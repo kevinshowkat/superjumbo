@@ -1,0 +1,170 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SelectFieldWithFeedback matches snapshot 1`] = `
+<Component
+  input={Object {}}
+  meta={Object {}}
+  name="foobar"
+  options={
+    Array [
+      Object {
+        "display": "Foo",
+        "value": "foo",
+      },
+      Object {
+        "display": "Bar",
+        "value": "bar",
+      },
+    ]
+  }
+>
+  <GenericFieldWithFeedback
+    input={Object {}}
+    meta={Object {}}
+    name="foobar"
+    options={
+      Array [
+        Object {
+          "display": "Foo",
+          "value": "foo",
+        },
+        Object {
+          "display": "Bar",
+          "value": "bar",
+        },
+      ]
+    }
+    renderInput={[Function]}
+  >
+    <FormGroup>
+      <div
+        className="form-group"
+      >
+        <FormLabel
+          column={false}
+          srOnly={false}
+        >
+          <label
+            className="form-label"
+          >
+            Foobar
+          </label>
+        </FormLabel>
+        <FormControl
+          as="select"
+        >
+          <select
+            className="form-control"
+          >
+            <option
+              key="0"
+              value="foo"
+            >
+              Foo
+            </option>
+            <option
+              key="1"
+              value="bar"
+            >
+              Bar
+            </option>
+          </select>
+        </FormControl>
+        <FormText
+          className="text-danger"
+        >
+          <small
+            className="text-danger form-text"
+          />
+        </FormText>
+      </div>
+    </FormGroup>
+  </GenericFieldWithFeedback>
+</Component>
+`;
+
+exports[`SelectFieldWithFeedback with an extra blank 1`] = `
+<Component
+  includeBlank={true}
+  input={Object {}}
+  meta={Object {}}
+  name="foobar"
+  options={
+    Array [
+      Object {
+        "display": "Foo",
+        "value": "foo",
+      },
+      Object {
+        "display": "Bar",
+        "value": "bar",
+      },
+    ]
+  }
+>
+  <GenericFieldWithFeedback
+    includeBlank={true}
+    input={Object {}}
+    meta={Object {}}
+    name="foobar"
+    options={
+      Array [
+        Object {
+          "display": "Foo",
+          "value": "foo",
+        },
+        Object {
+          "display": "Bar",
+          "value": "bar",
+        },
+      ]
+    }
+    renderInput={[Function]}
+  >
+    <FormGroup>
+      <div
+        className="form-group"
+      >
+        <FormLabel
+          column={false}
+          srOnly={false}
+        >
+          <label
+            className="form-label"
+          >
+            Foobar
+          </label>
+        </FormLabel>
+        <FormControl
+          as="select"
+        >
+          <select
+            className="form-control"
+          >
+            <option />
+            <option
+              key="0"
+              value="foo"
+            >
+              Foo
+            </option>
+            <option
+              key="1"
+              value="bar"
+            >
+              Bar
+            </option>
+          </select>
+        </FormControl>
+        <FormText
+          className="text-danger"
+        >
+          <small
+            className="text-danger form-text"
+          />
+        </FormText>
+      </div>
+    </FormGroup>
+  </GenericFieldWithFeedback>
+</Component>
+`;

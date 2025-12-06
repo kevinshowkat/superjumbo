@@ -1,0 +1,351 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ShareButton matches snapshot 1`] = `
+<Fragment>
+  <div
+    onClick={[Function]}
+  >
+    <FontAwesomeIcon
+      border={false}
+      className="nav-love"
+      fixedWidth={false}
+      flip={null}
+      icon={
+        Object {
+          "icon": Array [
+            640,
+            512,
+            Array [],
+            "f500",
+            "M192 256c61.9 0 112-50.1 112-112S253.9 32 192 32 80 82.1 80 144s50.1 112 112 112zm76.8 32h-8.3c-20.8 10-43.9 16-68.5 16s-47.6-6-68.5-16h-8.3C51.6 288 0 339.6 0 403.2V432c0 26.5 21.5 48 48 48h288c26.5 0 48-21.5 48-48v-28.8c0-63.6-51.6-115.2-115.2-115.2zM480 256c53 0 96-43 96-96s-43-96-96-96-96 43-96 96 43 96 96 96zm48 32h-3.8c-13.9 4.8-28.6 8-44.2 8s-30.3-3.2-44.2-8H432c-20.4 0-39.2 5.9-55.7 15.4 24.4 26.3 39.7 61.2 39.7 99.8v38.4c0 2.2-.5 4.3-.6 6.4H592c26.5 0 48-21.5 48-48 0-61.9-50.1-112-112-112z",
+          ],
+          "iconName": "user-friends",
+          "prefix": "fas",
+        }
+      }
+      inverse={false}
+      listItem={false}
+      mask={null}
+      pull={null}
+      pulse={false}
+      rotation={null}
+      size={null}
+      spin={false}
+      swapOpacity={false}
+      symbol={false}
+      title=""
+      transform={null}
+    />
+  </div>
+  <Bootstrap(Modal)
+    className="modal-dialog-custom"
+    onHide={[Function]}
+    show={false}
+  >
+    <ModalHeader
+      closeButton={true}
+      closeLabel="Close"
+    />
+    <ModalBody
+      style={
+        Object {
+          "flexDirection": "row",
+          "justifyContent": "center",
+        }
+      }
+    >
+      <div
+        className="text-center binary"
+        style={
+          Object {
+            "marginBottom": 10,
+          }
+        }
+      >
+        <b>
+          Ask a friend for a tip
+        </b>
+      </div>
+      <br />
+      <span
+        style={
+          Object {
+            "alignItems": "center",
+            "display": "flex",
+            "flexDirection": "row",
+            "justifyContent": "center",
+            "marginBottom": "20px",
+            "marginLeft": "10px",
+          }
+        }
+      >
+        <Component
+          game={
+            Object {
+              "end_time": "2019-12-31T00:00:00Z",
+              "game_scores": Array [],
+              "game_type": "wis",
+              "id": 1,
+              "is_scored": false,
+              "name": "Test",
+              "prop_creators": Array [],
+              "props": Array [
+                Object {
+                  "evaluation_details": "",
+                  "id": 1,
+                  "multiplier": 0,
+                  "prompt": "Prompt",
+                  "result": null,
+                  "user": Object {
+                    "id": 1,
+                    "profile": Object {
+                      "group": Object {
+                        "id": 1,
+                        "name": "Test group",
+                      },
+                      "is_admin": false,
+                      "is_baller": false,
+                      "is_subscriber": false,
+                      "paypal_username": null,
+                      "referred_by": null,
+                    },
+                    "username": "test_user",
+                  },
+                },
+              ],
+              "theme": "Sports",
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            }
+          }
+          gameUrl="http://example.com"
+        />
+            
+        <Component
+          game={
+            Object {
+              "end_time": "2019-12-31T00:00:00Z",
+              "game_scores": Array [],
+              "game_type": "wis",
+              "id": 1,
+              "is_scored": false,
+              "name": "Test",
+              "prop_creators": Array [],
+              "props": Array [
+                Object {
+                  "evaluation_details": "",
+                  "id": 1,
+                  "multiplier": 0,
+                  "prompt": "Prompt",
+                  "result": null,
+                  "user": Object {
+                    "id": 1,
+                    "profile": Object {
+                      "group": Object {
+                        "id": 1,
+                        "name": "Test group",
+                      },
+                      "is_admin": false,
+                      "is_baller": false,
+                      "is_subscriber": false,
+                      "paypal_username": null,
+                      "referred_by": null,
+                    },
+                    "username": "test_user",
+                  },
+                },
+              ],
+              "theme": "Sports",
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            }
+          }
+          gameUrl="http://example.com"
+        />
+            
+        <Component
+          game={
+            Object {
+              "end_time": "2019-12-31T00:00:00Z",
+              "game_scores": Array [],
+              "game_type": "wis",
+              "id": 1,
+              "is_scored": false,
+              "name": "Test",
+              "prop_creators": Array [],
+              "props": Array [
+                Object {
+                  "evaluation_details": "",
+                  "id": 1,
+                  "multiplier": 0,
+                  "prompt": "Prompt",
+                  "result": null,
+                  "user": Object {
+                    "id": 1,
+                    "profile": Object {
+                      "group": Object {
+                        "id": 1,
+                        "name": "Test group",
+                      },
+                      "is_admin": false,
+                      "is_baller": false,
+                      "is_subscriber": false,
+                      "paypal_username": null,
+                      "referred_by": null,
+                    },
+                    "username": "test_user",
+                  },
+                },
+              ],
+              "theme": "Sports",
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            }
+          }
+          gameUrl="http://example.com"
+        />
+            
+        <span
+          className="text-center"
+        >
+          <a
+            href="sms:?body=Check%20out%20this%20question%20for%20Test.%20What%20do%20you%20think?%20http://example.com"
+          >
+            <Button
+              active={false}
+              className="bet-button"
+              disabled={false}
+              type="button"
+              variant="primary"
+            >
+              <span
+                className="binary"
+              >
+                <FontAwesomeIcon
+                  border={false}
+                  className="td-promo"
+                  fixedWidth={false}
+                  flip={null}
+                  icon={
+                    Object {
+                      "icon": Array [
+                        512,
+                        512,
+                        Array [],
+                        "f7cd",
+                        "M256 32C114.6 32 0 125.1 0 240c0 49.6 21.4 95 57 130.7C44.5 421.1 2.7 466 2.2 466.5c-2.2 2.3-2.8 5.7-1.5 8.7 1.3 3 4.1 4.8 7.3 4.8 66.3 0 116-31.8 140.6-51.4 32.7 12.3 69 19.4 107.4 19.4 141.4 0 256-93.1 256-208S397.4 32 256 32zM128.2 304H116c-4.4 0-8-3.6-8-8v-16c0-4.4 3.6-8 8-8h12.3c6 0 10.4-3.5 10.4-6.6 0-1.3-.8-2.7-2.1-3.8l-21.9-18.8c-8.5-7.2-13.3-17.5-13.3-28.1 0-21.3 19-38.6 42.4-38.6H156c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8h-12.3c-6 0-10.4 3.5-10.4 6.6 0 1.3.8 2.7 2.1 3.8l21.9 18.8c8.5 7.2 13.3 17.5 13.3 28.1.1 21.3-19 38.6-42.4 38.6zm191.8-8c0 4.4-3.6 8-8 8h-16c-4.4 0-8-3.6-8-8v-68.2l-24.8 55.8c-2.9 5.9-11.4 5.9-14.3 0L224 227.8V296c0 4.4-3.6 8-8 8h-16c-4.4 0-8-3.6-8-8V192c0-8.8 7.2-16 16-16h16c6.1 0 11.6 3.4 14.3 8.8l17.7 35.4 17.7-35.4c2.7-5.4 8.3-8.8 14.3-8.8h16c8.8 0 16 7.2 16 16v104zm48.3 8H356c-4.4 0-8-3.6-8-8v-16c0-4.4 3.6-8 8-8h12.3c6 0 10.4-3.5 10.4-6.6 0-1.3-.8-2.7-2.1-3.8l-21.9-18.8c-8.5-7.2-13.3-17.5-13.3-28.1 0-21.3 19-38.6 42.4-38.6H396c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8h-12.3c-6 0-10.4 3.5-10.4 6.6 0 1.3.8 2.7 2.1 3.8l21.9 18.8c8.5 7.2 13.3 17.5 13.3 28.1.1 21.3-18.9 38.6-42.3 38.6z",
+                      ],
+                      "iconName": "sms",
+                      "prefix": "fas",
+                    }
+                  }
+                  inverse={false}
+                  listItem={false}
+                  mask={null}
+                  pull={null}
+                  pulse={false}
+                  rotation={null}
+                  size="2x"
+                  spin={false}
+                  swapOpacity={false}
+                  symbol={false}
+                  title=""
+                  transform={null}
+                />
+              </span>
+            </Button>
+          </a>
+               
+          <a
+            href="mailto:?subject=What%20do%20you%20think?&body=Check%20out%20this%20question%20for%20Test.%20What%20do%20you%20think?%20http://example.com"
+          >
+            <Button
+              active={false}
+              className="bet-button"
+              disabled={false}
+              type="button"
+              variant="primary"
+            >
+              <span
+                className="binary"
+              >
+                <FontAwesomeIcon
+                  border={false}
+                  className="spinner-pink"
+                  fixedWidth={false}
+                  flip={null}
+                  icon={
+                    Object {
+                      "icon": Array [
+                        512,
+                        512,
+                        Array [],
+                        "f0e0",
+                        "M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z",
+                      ],
+                      "iconName": "envelope",
+                      "prefix": "fas",
+                    }
+                  }
+                  inverse={false}
+                  listItem={false}
+                  mask={null}
+                  pull={null}
+                  pulse={false}
+                  rotation={null}
+                  size="2x"
+                  spin={false}
+                  swapOpacity={false}
+                  symbol={false}
+                  title=""
+                  transform={null}
+                />
+              </span>
+            </Button>
+          </a>
+          <br />
+        </span>
+      </span>
+    </ModalBody>
+  </Bootstrap(Modal)>
+</Fragment>
+`;

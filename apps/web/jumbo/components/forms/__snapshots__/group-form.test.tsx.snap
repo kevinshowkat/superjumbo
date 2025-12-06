@@ -1,0 +1,49 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GroupForm matches snapshot 1`] = `
+<GenericForm
+  fields={
+    Array [
+      Object {
+        "label": "Pool Name",
+        "name": "name",
+      },
+      Object {
+        "label": "Pool Photo or Gif",
+        "name": "thumbnail",
+        "type": "image",
+      },
+      Object {
+        "label": "Make private?",
+        "name": "private",
+        "type": "check",
+      },
+      Object {
+        "label": "Team Type",
+        "name": "scoring",
+        "options": Array [
+          Object {
+            "display": "Socialist",
+            "value": "avg",
+          },
+          Object {
+            "display": "Representative",
+            "value": "med",
+          },
+          Object {
+            "display": "Anarchy",
+            "value": "rnd",
+          },
+        ],
+        "type": "select",
+      },
+      Object {
+        "name": "location",
+        "type": "location",
+      },
+    ]
+  }
+  onSubmit={[Function]}
+  submitLabel="Create Team"
+/>
+`;

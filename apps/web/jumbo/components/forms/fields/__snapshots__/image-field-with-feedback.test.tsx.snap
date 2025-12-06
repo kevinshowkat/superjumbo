@@ -1,0 +1,84 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FileFieldWithFeedback matches snapshot 1`] = `
+<Component
+  input={
+    Object {
+      "onChange": [Function],
+    }
+  }
+  meta={Object {}}
+  name="foobar"
+>
+  <GenericFieldWithFeedback
+    input={
+      Object {
+        "onChange": [Function],
+      }
+    }
+    meta={Object {}}
+    name="foobar"
+    renderInput={[Function]}
+  >
+    <FormGroup>
+      <div
+        className="form-group"
+      >
+        <FormLabel
+          column={false}
+          srOnly={false}
+        >
+          <label
+            className="form-label"
+          >
+            Foobar
+          </label>
+        </FormLabel>
+        <FormRow>
+          <div
+            className="form-row"
+          >
+            <Col
+              className="custom-file"
+            >
+              <div
+                className="custom-file col"
+              >
+                <FormControl
+                  className="custom-file-input"
+                  onChange={[Function]}
+                  type="file"
+                >
+                  <input
+                    className="custom-file-input form-control-file"
+                    onChange={[Function]}
+                    type="file"
+                  />
+                </FormControl>
+                <FormLabel
+                  className="custom-file-label text-left"
+                  column={false}
+                  srOnly={false}
+                >
+                  <label
+                    className="custom-file-label text-left form-label"
+                  >
+                    Choose file
+                  </label>
+                </FormLabel>
+              </div>
+            </Col>
+          </div>
+        </FormRow>
+        <FormText
+          className="text-danger"
+        >
+          <small
+            className="text-danger form-text"
+          />
+        </FormText>
+      </div>
+    </FormGroup>
+  </GenericFieldWithFeedback>
+</Component>
+`;

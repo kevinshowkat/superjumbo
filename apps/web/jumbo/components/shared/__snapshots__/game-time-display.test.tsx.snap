@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameTimeDisplay matches snapshot 1`] = `
+<Component
+  endTime="2019-01-01T00:00:00Z"
+>
+  Game Ended
+</Component>
+`;

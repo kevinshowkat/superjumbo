@@ -1,0 +1,355 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameList basic rendering matches snapshot 1`] = `
+<div
+  style={
+    Object {
+      "position": "relative",
+    }
+  }
+>
+  <CardDeck
+    className="jumbo-card-deck "
+  >
+    <GameListItem
+      game={
+        Object {
+          "end_time": "2019-12-31T00:00:00Z",
+          "game_scores": Array [],
+          "game_type": "wis",
+          "id": 1,
+          "is_scored": false,
+          "name": "Test",
+          "prop_creators": Array [],
+          "props": Array [
+            Object {
+              "evaluation_details": "",
+              "id": 1,
+              "multiplier": 0,
+              "prompt": "Prompt",
+              "result": null,
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            },
+          ],
+          "theme": "Sports",
+          "user": Object {
+            "id": 1,
+            "profile": Object {
+              "group": Object {
+                "id": 1,
+                "name": "Test group",
+              },
+              "is_admin": false,
+              "is_baller": false,
+              "is_subscriber": false,
+              "paypal_username": null,
+              "referred_by": null,
+            },
+            "username": "test_user",
+          },
+        }
+      }
+      key="0"
+    />
+  </CardDeck>
+</div>
+`;
+
+exports[`GameList sorting matches snapshot 1`] = `
+<div
+  style={
+    Object {
+      "position": "relative",
+    }
+  }
+>
+  <CardDeck
+    className="jumbo-card-deck "
+  >
+    <GameListItem
+      game={
+        Object {
+          "end_time": "2019-01-01T06:00:00Z",
+          "game_scores": Array [],
+          "game_type": "wis",
+          "id": 1,
+          "is_scored": false,
+          "name": "Test",
+          "prop_creators": Array [],
+          "props": Array [
+            Object {
+              "evaluation_details": "",
+              "id": 1,
+              "multiplier": 0,
+              "prompt": "Prompt",
+              "result": null,
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            },
+          ],
+          "theme": "Sports",
+          "user": Object {
+            "id": 1,
+            "profile": Object {
+              "group": Object {
+                "id": 1,
+                "name": "Test group",
+              },
+              "is_admin": false,
+              "is_baller": false,
+              "is_subscriber": false,
+              "paypal_username": null,
+              "referred_by": null,
+            },
+            "username": "test_user",
+          },
+        }
+      }
+      key="0"
+    />
+    <GameListItem
+      game={
+        Object {
+          "end_time": "2019-01-01T08:00:00Z",
+          "game_scores": Array [],
+          "game_type": "wis",
+          "id": 1,
+          "is_scored": false,
+          "name": "Test",
+          "prop_creators": Array [],
+          "props": Array [
+            Object {
+              "evaluation_details": "",
+              "id": 1,
+              "multiplier": 0,
+              "prompt": "Prompt",
+              "result": null,
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            },
+          ],
+          "theme": "Sports",
+          "user": Object {
+            "id": 1,
+            "profile": Object {
+              "group": Object {
+                "id": 1,
+                "name": "Test group",
+              },
+              "is_admin": false,
+              "is_baller": false,
+              "is_subscriber": false,
+              "paypal_username": null,
+              "referred_by": null,
+            },
+            "username": "test_user",
+          },
+        }
+      }
+      key="1"
+    />
+    <GameListItem
+      game={
+        Object {
+          "end_time": "2019-01-01T08:00:00Z",
+          "game_scores": Array [],
+          "game_type": "wis",
+          "id": 1,
+          "is_scored": false,
+          "name": "Test",
+          "prop_creators": Array [],
+          "props": Array [
+            Object {
+              "evaluation_details": "",
+              "id": 1,
+              "multiplier": 0,
+              "prompt": "Prompt",
+              "result": null,
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            },
+          ],
+          "theme": "Sports",
+          "user": Object {
+            "id": 1,
+            "profile": Object {
+              "group": Object {
+                "id": 1,
+                "name": "Test group",
+              },
+              "is_admin": false,
+              "is_baller": false,
+              "is_subscriber": false,
+              "paypal_username": null,
+              "referred_by": null,
+            },
+            "username": "test_user",
+          },
+        }
+      }
+      key="2"
+    />
+    <GameListItem
+      game={
+        Object {
+          "end_time": "2019-01-01T02:00:00Z",
+          "game_scores": Array [],
+          "game_type": "wis",
+          "id": 1,
+          "is_scored": false,
+          "name": "Test",
+          "prop_creators": Array [],
+          "props": Array [
+            Object {
+              "evaluation_details": "",
+              "id": 1,
+              "multiplier": 0,
+              "prompt": "Prompt",
+              "result": null,
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            },
+          ],
+          "theme": "Sports",
+          "user": Object {
+            "id": 1,
+            "profile": Object {
+              "group": Object {
+                "id": 1,
+                "name": "Test group",
+              },
+              "is_admin": false,
+              "is_baller": false,
+              "is_subscriber": false,
+              "paypal_username": null,
+              "referred_by": null,
+            },
+            "username": "test_user",
+          },
+        }
+      }
+      key="3"
+    />
+    <GameListItem
+      game={
+        Object {
+          "end_time": "2019-01-01T00:00:00Z",
+          "game_scores": Array [],
+          "game_type": "wis",
+          "id": 1,
+          "is_scored": false,
+          "name": "Test",
+          "prop_creators": Array [],
+          "props": Array [
+            Object {
+              "evaluation_details": "",
+              "id": 1,
+              "multiplier": 0,
+              "prompt": "Prompt",
+              "result": null,
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            },
+          ],
+          "theme": "Sports",
+          "user": Object {
+            "id": 1,
+            "profile": Object {
+              "group": Object {
+                "id": 1,
+                "name": "Test group",
+              },
+              "is_admin": false,
+              "is_baller": false,
+              "is_subscriber": false,
+              "paypal_username": null,
+              "referred_by": null,
+            },
+            "username": "test_user",
+          },
+        }
+      }
+      key="4"
+    />
+  </CardDeck>
+</div>
+`;

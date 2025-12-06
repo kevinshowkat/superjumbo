@@ -1,0 +1,253 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameForm matches snapshot 1`] = `
+<GenericForm
+  fields={
+    Array [
+      Object {
+        "label": "Name your game",
+        "name": "name",
+        "placeholder": "e.g. Niners vs. Dolphins",
+      },
+      Object {
+        "label": "Pick the category for your game",
+        "name": "theme",
+        "options": Array [
+          Object {
+            "display": "🏈 NFL",
+            "value": "🏈 NFL",
+          },
+          Object {
+            "display": "🏈 NCAA",
+            "value": "🏈 NCAA",
+          },
+          Object {
+            "display": "🏀 NBA",
+            "value": "🏀 NBA",
+          },
+          Object {
+            "display": "🏀 NCAA",
+            "value": "🏀 NCAA",
+          },
+          Object {
+            "display": "⚾ MLB",
+            "value": "⚾ MLB",
+          },
+          Object {
+            "display": "⚾ NCAA",
+            "value": "⚾ NCAA",
+          },
+          Object {
+            "display": "🏒 NHL",
+            "value": "🏒 NHL",
+          },
+          Object {
+            "display": "🏒 NCAA",
+            "value": "🏒 NCAA",
+          },
+          Object {
+            "display": "🐎 Horse Racing",
+            "value": "🐎 Horse Racing",
+          },
+          Object {
+            "display": "🎾 Tennis",
+            "value": "🎾 Tennis",
+          },
+          Object {
+            "display": "🥊 Boxing",
+            "value": "🥊 Boxing",
+          },
+          Object {
+            "display": "⛳ Golf",
+            "value": "⛳ Golf",
+          },
+          Object {
+            "display": "⚽ Soccer",
+            "value": "⚽ Soccer",
+          },
+          Object {
+            "display": "🎮 Sports Sims",
+            "value": "🎮 Sports Sims",
+          },
+          Object {
+            "display": "🏎️ Auto Racing",
+            "value": "🏎️ Auto Racing",
+          },
+          Object {
+            "display": "🎯️ Darts",
+            "value": "🎯 Darts",
+          },
+          Object {
+            "display": "🚴 Cycling",
+            "value": "🚴 Cycling",
+          },
+          Object {
+            "display": "🤼 MMA",
+            "value": "🤼 MMA",
+          },
+          Object {
+            "display": "🤼 WWE",
+            "value": "🤼 WWE",
+          },
+          Object {
+            "display": "🎰 Lottery",
+            "value": "🎰 Lottery",
+          },
+          Object {
+            "display": "📺 TV Shows",
+            "value": "📺 TV Shows",
+          },
+          Object {
+            "display": "📈 Markets",
+            "value": "📈 Markets",
+          },
+          Object {
+            "display": "🤣 Just for Fun",
+            "value": "🤣 Just for Fun",
+          },
+        ],
+        "type": "select",
+      },
+      Object {
+        "label": "When should last wagers be accepted? (EST)",
+        "name": "end_time",
+        "type": "datetime",
+      },
+    ]
+  }
+  initialValues={
+    Object {
+      "bar_owned": true,
+      "end_time": 2019-01-02T00:00:00.000Z,
+    }
+  }
+  onSubmit={[Function]}
+  submitLabel="publish game"
+/>
+`;
+
+exports[`GameForm with code 1`] = `
+<GenericForm
+  fields={
+    Array [
+      Object {
+        "label": "Name your game",
+        "name": "name",
+        "placeholder": "e.g. Niners vs. Dolphins",
+      },
+      Object {
+        "label": "Pick the category for your game",
+        "name": "theme",
+        "options": Array [
+          Object {
+            "display": "🏈 NFL",
+            "value": "🏈 NFL",
+          },
+          Object {
+            "display": "🏈 NCAA",
+            "value": "🏈 NCAA",
+          },
+          Object {
+            "display": "🏀 NBA",
+            "value": "🏀 NBA",
+          },
+          Object {
+            "display": "🏀 NCAA",
+            "value": "🏀 NCAA",
+          },
+          Object {
+            "display": "⚾ MLB",
+            "value": "⚾ MLB",
+          },
+          Object {
+            "display": "⚾ NCAA",
+            "value": "⚾ NCAA",
+          },
+          Object {
+            "display": "🏒 NHL",
+            "value": "🏒 NHL",
+          },
+          Object {
+            "display": "🏒 NCAA",
+            "value": "🏒 NCAA",
+          },
+          Object {
+            "display": "🐎 Horse Racing",
+            "value": "🐎 Horse Racing",
+          },
+          Object {
+            "display": "🎾 Tennis",
+            "value": "🎾 Tennis",
+          },
+          Object {
+            "display": "🥊 Boxing",
+            "value": "🥊 Boxing",
+          },
+          Object {
+            "display": "⛳ Golf",
+            "value": "⛳ Golf",
+          },
+          Object {
+            "display": "⚽ Soccer",
+            "value": "⚽ Soccer",
+          },
+          Object {
+            "display": "🎮 Sports Sims",
+            "value": "🎮 Sports Sims",
+          },
+          Object {
+            "display": "🏎️ Auto Racing",
+            "value": "🏎️ Auto Racing",
+          },
+          Object {
+            "display": "🎯️ Darts",
+            "value": "🎯 Darts",
+          },
+          Object {
+            "display": "🚴 Cycling",
+            "value": "🚴 Cycling",
+          },
+          Object {
+            "display": "🤼 MMA",
+            "value": "🤼 MMA",
+          },
+          Object {
+            "display": "🤼 WWE",
+            "value": "🤼 WWE",
+          },
+          Object {
+            "display": "🎰 Lottery",
+            "value": "🎰 Lottery",
+          },
+          Object {
+            "display": "📺 TV Shows",
+            "value": "📺 TV Shows",
+          },
+          Object {
+            "display": "📈 Markets",
+            "value": "📈 Markets",
+          },
+          Object {
+            "display": "🤣 Just for Fun",
+            "value": "🤣 Just for Fun",
+          },
+        ],
+        "type": "select",
+      },
+      Object {
+        "label": "When should last wagers be accepted? (EST)",
+        "name": "end_time",
+        "type": "datetime",
+      },
+    ]
+  }
+  initialValues={
+    Object {
+      "bar_owned": true,
+      "end_time": 2019-01-02T00:00:00.000Z,
+    }
+  }
+  onSubmit={[Function]}
+  submitLabel="publish game"
+/>
+`;

@@ -1,0 +1,122 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`EditGameRoute matches snapshot 1`] = `
+<Container
+  fluid={false}
+>
+  <Link
+    to="/game/1"
+  >
+    <h4
+      className="text-right quiet-link special-link"
+    >
+      <FontAwesomeIcon
+        border={false}
+        className="special-link"
+        fixedWidth={false}
+        flip={null}
+        icon={
+          Object {
+            "icon": Array [
+              352,
+              512,
+              Array [],
+              "f00d",
+              "M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z",
+            ],
+            "iconName": "times",
+            "prefix": "fas",
+          }
+        }
+        inverse={false}
+        listItem={false}
+        mask={null}
+        pull={null}
+        pulse={false}
+        rotation={null}
+        size="lg"
+        spin={false}
+        swapOpacity={false}
+        symbol={false}
+        title=""
+        transform={null}
+      />
+    </h4>
+  </Link>
+  <br />
+  <h2
+    className="binary text-left"
+  >
+    Edit Game
+  </h2>
+  <span
+    className="nav-color"
+  >
+    Test
+  </span>
+  <br />
+  <br />
+  <div
+    className="text-left"
+  >
+    <GameForm
+      allowCode={false}
+      allowPrize={false}
+      game={
+        Object {
+          "end_time": "2019-12-31T00:00:00Z",
+          "game_scores": Array [],
+          "game_type": "wis",
+          "id": 1,
+          "is_scored": false,
+          "name": "Test",
+          "prop_creators": Array [],
+          "props": Array [
+            Object {
+              "evaluation_details": "",
+              "id": 1,
+              "multiplier": 0,
+              "prompt": "Prompt",
+              "result": null,
+              "user": Object {
+                "id": 1,
+                "profile": Object {
+                  "group": Object {
+                    "id": 1,
+                    "name": "Test group",
+                  },
+                  "is_admin": false,
+                  "is_baller": false,
+                  "is_subscriber": false,
+                  "paypal_username": null,
+                  "referred_by": null,
+                },
+                "username": "test_user",
+              },
+            },
+          ],
+          "theme": "Sports",
+          "user": Object {
+            "id": 1,
+            "profile": Object {
+              "group": Object {
+                "id": 1,
+                "name": "Test group",
+              },
+              "is_admin": false,
+              "is_baller": false,
+              "is_subscriber": false,
+              "paypal_username": null,
+              "referred_by": null,
+            },
+            "username": "test_user",
+          },
+        }
+      }
+      onSubmit={[Function]}
+    />
+  </div>
+  <br />
+  <br />
+</Container>
+`;

@@ -1,0 +1,48 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DatetimeFieldWithFeedback matches snapshot 1`] = `
+<Component
+  input={Object {}}
+  meta={Object {}}
+  name="foobar"
+>
+  <GenericFieldWithFeedback
+    input={Object {}}
+    meta={Object {}}
+    name="foobar"
+    renderInput={[Function]}
+  >
+    <FormGroup>
+      <div
+        className="form-group"
+      >
+        <FormLabel
+          column={false}
+          srOnly={false}
+        >
+          <label
+            className="form-label"
+          >
+            Foobar
+          </label>
+        </FormLabel>
+        <FormControl
+          type="datetime-local"
+        >
+          <input
+            className="form-control"
+            type="datetime-local"
+          />
+        </FormControl>
+        <FormText
+          className="text-danger"
+        >
+          <small
+            className="text-danger form-text"
+          />
+        </FormText>
+      </div>
+    </FormGroup>
+  </GenericFieldWithFeedback>
+</Component>
+`;

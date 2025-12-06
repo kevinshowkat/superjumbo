@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tv.superjumbo",
+      "sha256_cert_fingerprints": [
+        "6B:96:A7:F7:EB:A0:50:4B:0D:F3:6E:B8:2A:91:D4:50:BC:6D:E5:B3:D6:C6:E4:E2:B2:CD:6A:BB:89:E4:63:73"
+      ]
+    }
+  }
+]

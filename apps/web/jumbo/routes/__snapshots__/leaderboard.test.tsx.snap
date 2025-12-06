@@ -1,0 +1,460 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LeaderboardRoute matches snapshot 1`] = `
+<div>
+  <Link
+    to="/throne-room"
+  >
+    <Alert
+      alertKey="weekly-timer"
+      className="alert-custom4c"
+    >
+      <div
+        className="user-header-home"
+        style={
+          Object {
+            "paddingBottom": 5,
+            "paddingTop": 5,
+          }
+        }
+      >
+        <div>
+                
+          <div
+            className="jeopardy even-duller text-center  small-host-text2"
+          >
+            next cashout in
+          </div>
+          <div
+            className="text-center"
+            style={
+              Object {
+                "paddingBottom": 15,
+                "paddingTop": 3,
+              }
+            }
+          >
+            <h2
+              className="wager"
+            >
+              <Component
+                endTime="2022-09-26T03:59:59.999Z"
+              />
+            </h2>
+            <div
+              className="text-center small-host-text2"
+              style={
+                Object {
+                  "paddingTop": 15,
+                }
+              }
+            >
+              <span
+                className="even-duller jeopardy"
+              >
+                minimum: 
+                <small>
+                  <b>
+                    $25
+                  </b>
+                </small>
+                  
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Alert>
+  </Link>
+  <div
+    className="play-header"
+  >
+    <div>
+       
+      <div
+        className="text-center"
+      >
+           
+      </div>
+    </div>
+  </div>
+  <Container
+    fluid={false}
+  >
+    <div
+      style={
+        Object {
+          "paddingBottom": 10,
+          "paddingTop": 10,
+        }
+      }
+    >
+      <div
+        className="text-left"
+      >
+        <div
+          className="vertical-center text-center details-text"
+        >
+          <Link
+            to="/leaderboard-last-week"
+          >
+            <div
+              style={
+                Object {
+                  "padding": 4,
+                  "paddingTop": 2,
+                }
+              }
+            >
+              <span
+                className="even-duller jeopardy"
+              >
+                <FontAwesomeIcon
+                  border={false}
+                  className="even-duller"
+                  fixedWidth={false}
+                  flip={null}
+                  icon={
+                    Object {
+                      "icon": Array [
+                        512,
+                        512,
+                        Array [],
+                        "f1da",
+                        "M504 255.531c.253 136.64-111.18 248.372-247.82 248.468-59.015.042-113.223-20.53-155.822-54.911-11.077-8.94-11.905-25.541-1.839-35.607l11.267-11.267c8.609-8.609 22.353-9.551 31.891-1.984C173.062 425.135 212.781 440 256 440c101.705 0 184-82.311 184-184 0-101.705-82.311-184-184-184-48.814 0-93.149 18.969-126.068 49.932l50.754 50.754c10.08 10.08 2.941 27.314-11.313 27.314H24c-8.837 0-16-7.163-16-16V38.627c0-14.254 17.234-21.393 27.314-11.314l49.372 49.372C129.209 34.136 189.552 8 256 8c136.81 0 247.747 110.78 248 247.531zm-180.912 78.784l9.823-12.63c8.138-10.463 6.253-25.542-4.21-33.679L288 256.349V152c0-13.255-10.745-24-24-24h-16c-13.255 0-24 10.745-24 24v135.651l65.409 50.874c10.463 8.137 25.541 6.253 33.679-4.21z",
+                      ],
+                      "iconName": "history",
+                      "prefix": "fas",
+                    }
+                  }
+                  inverse={false}
+                  listItem={false}
+                  mask={null}
+                  pull={null}
+                  pulse={false}
+                  rotation={null}
+                  size={null}
+                  spin={false}
+                  swapOpacity={false}
+                  symbol={false}
+                  title=""
+                  transform={null}
+                />
+                  see last week's winners
+              </span>
+            </div>
+          </Link>
+        </div>
+      </div>
+      <div
+        className="binary text-left h1-companion"
+        style={
+          Object {
+            "paddingBottom": 0,
+            "paddingTop": 0,
+          }
+        }
+      >
+        <b>
+          Standings This Week
+        </b>
+      </div>
+    </div>
+    <div>
+      <Leaderboard
+        userName="test_user"
+      />
+    </div>
+    <br />
+    <div
+      className="text-left"
+    >
+      <h6
+        className="even-duller"
+        style={
+          Object {
+            "marginTop": 25,
+          }
+        }
+      >
+        Weekly Cashout Minimum - Rules
+      </h6>
+      <p
+        className="small even-duller text-left"
+        style={
+          Object {
+            "marginTop": 7,
+          }
+        }
+      >
+        All or nothing. You will receive your balance on
+         
+        Tuesday, Sep 27th
+          if you are at or over the 
+        <b>
+          Cashout Minimum
+        </b>
+         ($25) when all games ending prior to
+         
+        Sunday, Sep 25th 11:59 PM
+         are graded. 
+        <a
+          className="even-duller"
+          href="/rules"
+        >
+          Read 
+          <u>
+            The Rules
+          </u>
+        </a>
+         for more info.  
+        <br />
+        <br />
+        You can add or change your preferred cashout method in 
+        <a
+          className="even-duller"
+          href="/settings"
+        >
+          <u>
+            Your Settings
+          </u>
+          ,
+        </a>
+         otherwise it will be sent as a PayPal to the email you registered with.
+      </p>
+    </div>
+    <br />
+    <h6
+      className="nav-color-dull"
+      style={
+        Object {
+          "marginBottom": 5,
+        }
+      }
+    >
+      Legend
+    </h6>
+    <ul
+      className="text-left"
+    >
+      <li
+        className="text-left small nav-color-dull"
+      >
+        <FontAwesomeIcon
+          border={false}
+          className="gold-color"
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                640,
+                512,
+                Array [],
+                "f460",
+                "M232 256c0 13.2-10.8 24-24 24s-24-10.8-24-24 10.8-24 24-24 24 10.8 24 24zm252-49.7l150 120c6.7 5.4 8 15.2 2.8 22.1l-78.2 104.3c-4.8 6.5-13.7 8.3-20.7 4.3l-150.4-86C312.1 484.4 150.8 492.8 61 403c-65.5-65.5-78.1-163.8-38-242-14.4-11.8-23-29.7-23-49 0-35.3 28.7-64 64-64 19.2 0 36.9 8.9 49 23.5 65.3-33.6 144.4-30.8 207 9.3l86.6 63.6c5.3 4.2 7.3 11.3 5.1 17.7l-10.2 29.5c-1.1 3.2-.1 6.7 2.6 8.9l25.2 20.2c2.6 2.1 6.2 2.3 9.1.6l27.4-16.2c5.8-3.4 13-2.9 18.2 1.2zM85.5 88.3C79.7 83 72 80 64 80c-17.7 0-32 14.3-32 32 0 8.1 3.3 15.4 8.4 21.2 15.2-20.6 27.3-31.9 45.1-44.9zM280 256c0-39.7-32.3-72-72-72s-72 32.3-72 72 32.3 72 72 72 72-32.3 72-72z",
+              ],
+              "iconName": "whistle",
+              "prefix": "fas",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size={null}
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+          —  Mod
+      </li>
+      <li
+        className="text-left small nav-color-dull"
+      >
+        GP  —  Games played (this week)
+      </li>
+      <li
+        className="text-left small nav-color-dull"
+      >
+        <FontAwesomeIcon
+          border={false}
+          className=""
+          fixedWidth={false}
+          flip={null}
+          icon={
+            Object {
+              "icon": Array [
+                576,
+                512,
+                Array [],
+                "f4d3",
+                "M432 256c-8.8 0-16 7.2-16 16s7.2 16 16 16 16-7.2 16-16-7.2-16-16-16zm128-32h-29.5c-11.1-25.3-28.7-46.9-50.5-63.4V96h-16c-30.3 0-57.8 10.1-80.9 26.2.4-3.4.9-6.7.9-10.2C384 50.1 333.9 0 272 0S160 50.1 160 112c0 9.7 1.6 18.9 4 27.9C115 159.7 78 203 67.2 256H56c-14.8 0-26.5-13.5-23.5-28.8C34.7 215.8 45.4 208 57 208h1c3.3 0 6-2.7 6-6v-20c0-3.3-2.7-6-6-6-28.5 0-53.9 20.4-57.5 48.6C-3.9 258.8 22.7 288 56 288h8c0 52.2 25.4 98.1 64 127.3V496c0 8.8 7.2 16 16 16h112c8.8 0 16-7.2 16-16v-48h64v48c0 8.8 7.2 16 16 16h112c8.8 0 16-7.2 16-16v-80.9c11.7-9 22.4-19.3 31.3-31.1H560c8.8 0 16-7.2 16-16V240c0-8.8-7.2-16-16-16zM272 32c44.2 0 80 35.8 80 80 0 5.5-.6 10.8-1.6 16H224c-10.1 0-19.9 1.2-29.5 3-1.6-6.1-2.5-12.4-2.5-19 0-44.2 35.8-80 80-80zm272 320h-48.7c-17 22.4-17 24.1-47.3 47.3V480h-80v-64H240v64h-80v-80.7c-64.9-49-64-93.5-64-111.3 0-70.6 57.4-128 128-128h161.7c16.9-13.5 33.2-26.5 62.3-30.8v47.3c39.7 30.1 44 39.3 61.6 79.5H544v96z",
+              ],
+              "iconName": "piggy-bank",
+              "prefix": "fal",
+            }
+          }
+          inverse={false}
+          listItem={false}
+          mask={null}
+          pull={null}
+          pulse={false}
+          rotation={null}
+          size={null}
+          spin={false}
+          swapOpacity={false}
+          symbol={false}
+          title=""
+          transform={null}
+        />
+          —  Player's balance for the week.
+      </li>
+      <li
+        className="text-left small nav-color-dull"
+      >
+        EPG   —  Earnings Per Game
+      </li>
+    </ul>
+    <hr />
+    <ForwardRef
+      noGutters={false}
+    >
+      <Col>
+         
+        <div
+          className="text-center nav-footer"
+        >
+          <a
+            href="http://www.facebook.com/wagertownusa"
+          >
+            <FontAwesomeIcon
+              border={false}
+              className="nav-color"
+              fixedWidth={false}
+              flip={null}
+              icon={
+                Object {
+                  "icon": Array [
+                    512,
+                    512,
+                    Array [],
+                    "f09a",
+                    "M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z",
+                  ],
+                  "iconName": "facebook",
+                  "prefix": "fab",
+                }
+              }
+              inverse={false}
+              listItem={false}
+              mask={null}
+              pull={null}
+              pulse={false}
+              rotation={null}
+              size="lg"
+              spin={false}
+              swapOpacity={false}
+              symbol={false}
+              title=""
+              transform={null}
+            />
+          </a>
+                
+          <a
+            href="http://twitter.com/wagertownusa/"
+          >
+            <FontAwesomeIcon
+              border={false}
+              className="nav-color"
+              fixedWidth={false}
+              flip={null}
+              icon={
+                Object {
+                  "icon": Array [
+                    512,
+                    512,
+                    Array [],
+                    "f099",
+                    "M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z",
+                  ],
+                  "iconName": "twitter",
+                  "prefix": "fab",
+                }
+              }
+              inverse={false}
+              listItem={false}
+              mask={null}
+              pull={null}
+              pulse={false}
+              rotation={null}
+              size="lg"
+              spin={false}
+              swapOpacity={false}
+              symbol={false}
+              title=""
+              transform={null}
+            />
+          </a>
+                
+          <a
+            href="mailto:support@wager.town"
+          >
+            <FontAwesomeIcon
+              border={false}
+              className="nav-color"
+              fixedWidth={false}
+              flip={null}
+              icon={
+                Object {
+                  "icon": Array [
+                    512,
+                    512,
+                    Array [],
+                    "f0e0",
+                    "M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z",
+                  ],
+                  "iconName": "envelope",
+                  "prefix": "fas",
+                }
+              }
+              inverse={false}
+              listItem={false}
+              mask={null}
+              pull={null}
+              pulse={false}
+              rotation={null}
+              size="lg"
+              spin={false}
+              swapOpacity={false}
+              symbol={false}
+              title=""
+              transform={null}
+            />
+          </a>
+        </div>
+      </Col>
+    </ForwardRef>
+    <hr />
+    <br />
+    <div
+      className="text-center"
+    >
+      <span
+        className="even-duller small"
+      >
+        “Always make a total effort, 
+        <br />
+        even when the odds are against you.” 
+        <br />
+        – Arnold Palmer
+      </span>
+    </div>
+    <br />
+  </Container>
+</div>
+`;

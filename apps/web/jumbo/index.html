@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <title>Jumbo</title>
+    <link href="/vendor-styles.css" rel="stylesheet" />
+    <link href="/main.css" rel="stylesheet" />
+    <link rel="manifest" href="/manifest.json" />
+    <link
+      rel="shortcut icon"
+      type="image/png"
+      href="/static/images/icons-192.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/static/images/icons-192.png"
+    />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script>
+      // Front-end runtime configuration. Override these values in a deployment
+      // template or by setting window.__JUMBO_CONFIG__ before the bundles load.
+      window.__JUMBO_CONFIG__ = Object.assign(
+        {
+          API_ROOT: "http://127.0.0.1:8000/api",
+          STRIPE_PUBLIC_KEY: "",
+          VAPID_PUBLIC_KEY: "",
+        },
+        window.__JUMBO_CONFIG__ || {}
+      );
+    </script>
+    <script type="text/javascript" src="/vendor-bundle.js"></script>
+    <script type="text/javascript" src="/main-bundle.js"></script>
+  </body>
+</html>

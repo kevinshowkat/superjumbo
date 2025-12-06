@@ -1,0 +1,57 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`WagersByPropRow matches snapshot 1`] = `
+<tr>
+  <td
+    className="content-44 nav-color-dull align-middle"
+  >
+    <span
+      className="align-middle small binary"
+    >
+      <b>
+        Prompt
+      </b>
+    </span>
+  </td>
+  <td>
+    <span
+      className="nav-love small"
+    >
+      <span
+        className="user-header"
+      >
+        -
+        Infinity
+      </span>
+    </span>
+  </td>
+  <td
+    className="nav-color-dull"
+  >
+    <b
+      className="wager small"
+    >
+      Yes 
+    </b>
+  </td>
+  <td
+    className="small wager"
+  >
+    <b
+      className="nav-color-dull"
+    >
+      $
+      0.20
+    </b>
+  </td>
+  <td
+    className="small nav-love"
+  >
+    <span>
+      $
+      0.00
+       
+    </span>
+  </td>
+</tr>
+`;
