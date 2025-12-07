@@ -93,7 +93,7 @@ exports[`AboutRoute matches snapshot 1`] = `
         >
           <img
             className="left wnj-logo"
-            src="https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/unnamed%20(58).jpg?alt=media&token=e57970a4-367d-4dc6-a7cd-72547a0a1cd7"
+            src="https://example.com/placeholder.jpg"
             style={
               Object {
                 "paddingBottom": 15,

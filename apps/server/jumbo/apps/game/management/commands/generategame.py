@@ -71,7 +71,7 @@ class Command(BaseCommand):
              "stock": {
                 "lat": 40.69,
                 "lng": -73.93,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/giphy%20-%202020-10-21T000338.474.gif?alt=media&token=a6dbbdc0-d30a-41c6-937f-22e4ad35190d",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "city_name": "Crypto",
                 "prize": "Points",
                 "alias": "financial",
@@ -79,7 +79,7 @@ class Command(BaseCommand):
              "lotto": {
                 "lat": 29.80,
                 "lng": -98.33,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/giphy%20-%202020-10-22T000548.330.gif?alt=media&token=617f8c7e-6741-4502-b9c0-fd76530c9400",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "city_name": "Lotto",
                 "prize": "Points",
                 "alias": "america",
@@ -87,7 +87,7 @@ class Command(BaseCommand):
              "social": {
                 "lat": 29.80,
                 "lng": -98.33,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/twitterrrrr.gif?alt=media&token=fd829e42-0406-4c24-8195-939cb164778d",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "city_name": "Social",
                 "prize": "Points",
                 "alias": "social",
@@ -95,7 +95,7 @@ class Command(BaseCommand):
             "stimulus": {
                 "lat": 29.80,
                 "lng": -98.33,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/giphy%20(21).gif?alt=media&token=42647f4a-b00c-4023-aa26-d7ca56cc9cd2",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "city_name": "Stimulus Freebie",
                 "prize": "Points",
                 "alias": "stimulus",
@@ -105,13 +105,13 @@ class Command(BaseCommand):
                 "lng": -98.33,
                 "city_name": "Houston",
                 "alias": "houston",
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/houston-blank.gif?alt=media&token=03517bf0-624d-4063-81ab-80479ac7fd1f",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "prize": "Points",
             },
             "bo": {
                 "lat": 42.36,
                 "lng": -71.06,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/boston.gif?alt=media&token=6f8b3466-db4a-4569-8ba9-6b809c4dd670",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "city_name": "Boston",
                 "prize": "💰 Points Game",
                 "bias_team": "2",
@@ -119,37 +119,37 @@ class Command(BaseCommand):
             "portland": {
                 "lat": 29.80,
                 "lng": -98.33,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/portland.gif?alt=media&token=042a4177-830c-43e9-9ea8-615c9d910757",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "prize": "Points",
             },
             "philly": {
                 "lat": 29.80,
                 "lng": -98.33,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/philly.gif?alt=media&token=42cc5976-2cf8-4fa8-aae5-8f45469b45d8",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "prize": "Points",
             },
             "utah": {
                  "lat": 29.80,
                 "lng": -98.33,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/utah.gif?alt=media&token=1a9bad22-9a8a-4061-b602-e136913e9d98",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "prize": "Points",
             },
             "nola": {
                 "lat": 29.80,
                 "lng": -98.33,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/nola-master.gif?alt=media&token=71669ab4-e167-4353-bb91-9286b3700893",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "prize": "Points",
             },
             "baseballs": {
                 "lat": 29.80,
                 "lng": -98.33,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/mlb-baseballs.jpg?alt=media&token=3025f6b0-72b2-406d-ad5c-170b18a1931f",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "prize": "Points",
             },
             "generic": {
                 "lat": 29.80,
                 "lng": -98.33,
-                "thumbnail": "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/basketballs-generic.jpg?alt=media&token=2c222e34-b4f0-4d71-b28d-0337e94703bb",
+                "thumbnail": "https://example.com/placeholder.gif",
                 "prize": "Points",
             },
         }
@@ -159,7 +159,7 @@ class Command(BaseCommand):
             game_config["end_time"] = end_time
             game_config[
                 "thumbnail"
-            ] = "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/giphy%20-%202020-02-05T155109.683.gif?alt=media&token=f8978662-a173-4608-8ada-9f39ef463767"
+            ] = "https://example.com/placeholder.gif"
             game_config[
                 "name"
             ] = f"Super Jumbo's NBA Daily Bonus Pick 'Em Game - {end_time.strftime('%m/%d')}"
@@ -333,7 +333,7 @@ class Command(BaseCommand):
             game_config["end_time"] = end_time
             game_config[
                 "thumbnail"
-            ] = "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/beat_the_computer_nfl.png?alt=media&token=0521c8e3-fa24-47fe-82e8-6db576af0436"  # Hardcoded
+            ] = "https://example.com/placeholder.gif"  # Hardcoded
             game_config[
                 "name"
             ] = f"NFL Weekly RoboProp - ending {end_time.strftime('%m/%d')}"

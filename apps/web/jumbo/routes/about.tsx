@@ -17,7 +17,7 @@ import { Link } from "react-router-dom";
 
 const LOGO = "/static/images/wager-town-banner.png";
 const WNJ =
-  "https://firebasestorage.googleapis.com/v0/b/superjumbo-c413b.appspot.com/o/unnamed%20(58).jpg?alt=media&token=e57970a4-367d-4dc6-a7cd-72547a0a1cd7";
+  "https://example.com/placeholder.jpg";
 
 const AboutRoute: React.FC = () => {
   return (
