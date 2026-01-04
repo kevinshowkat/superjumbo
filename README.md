@@ -6,6 +6,22 @@
 
 Unified repository containing the Jumbo React front end and Django REST API. Use this codebase to explore the project locally or as a starting point for your own deployment.
 
+## What it is
+Super Jumbo / Wager Town is a sports prediction game for groups. It supports picks, leaderboards, and paid entries (Stripe) with optional web push notifications.
+
+## Features
+- create prediction games and props
+- invite friends, track picks, and score results
+- payments via Stripe (optional)
+- web push notifications (optional)
+
+## Stack
+| Layer | Tech |
+| --- | --- |
+| Web | React + TypeScript + Webpack |
+| API | Django + Django REST Framework |
+| Jobs | Celery + Redis |
+
 ## Repo layout
 - `apps/server` – Django API, Celery worker definitions, Procfile.
 - `apps/web` – React/TypeScript client and shared core package.
